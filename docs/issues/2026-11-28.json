@@ -1,0 +1,340 @@
+{
+  "date": "2026-11-28",
+  "date_long": "Saturday, November 28, 2026",
+  "date_mast": "SATURDAY 28 NOVEMBER 2026",
+  "built_at": "2026-11-28T18:47:00.948752+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+          "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-11-28T08:08:11+00:00",
+          "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the…",
+          "tags": []
+        },
+        {
+          "title": "Satellites Have a Ground-Level Cybersecurity Problem",
+          "url": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
+          "source": "Dark Reading",
+          "section": "email_security",
+          "published": "2026-11-24T22:05:34+00:00",
+          "summary": "Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace.",
+          "tags": []
+        },
+        {
+          "title": "The Microsoft Outage Brought a Surge of Phishing Email",
+          "url": "https://blog.knowbe4.com/microsoft-outage-phishing-email-surge",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-11-24T13:00:01+00:00",
+          "summary": "Lead Analysts : Prabhakaran R, Jeewan Singh Jalal",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-11-28T17:45:40+00:00",
+          "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as…",
+          "tags": []
+        },
+        {
+          "title": "datasette-charts 0.4a0",
+          "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-11-27T23:57:17+00:00",
+          "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the…",
+          "tags": []
+        },
+        {
+          "title": "Silently degrading the model's capabilities IS sabotage",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "source": "Hacker News",
+          "section": "ai",
+          "published": "2026-11-28T15:55:54+00:00",
+          "summary": "",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "After multiple setbacks, Kanal Brussels museum finally opens in partnership with Paris's Centre Pompidou",
+          "url": "https://www.lemonde.fr/en/culture/article/2026/11/28/after-multiple-setbacks-brussels-kanal-museum-finally-opens-in-partnership-with-paris-s-centre-pompidou_6790786_30.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-11-28T18:00:04+00:00",
+          "summary": "Despite its controversial location, soaring budget, lack of permanent collection and reliance on major museums, Kanal has put Brussels on the map of Europe's leading cultural institutions.",
+          "tags": []
+        },
+        {
+          "title": "French presidential election: Teddy Riner, an outsider candidate seeking credibility",
+          "url": "https://www.lemonde.fr/en/politics/article/2026/11/28/french-presidential-election-teddy-riner-an-outsider-candidate-seeking-credibility_6790753_5.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-11-28T16:55:45+00:00",
+          "summary": "Initial surprise over the Olympic champion has given way to doubt after a series of vague statements and repeated clichés. His inner circle has rejected any suggestion of naïveté and has pointed the finger at commentators quick to attack those 'who are not…",
+          "tags": []
+        },
+        {
+          "title": "Ukraine restricts reporting on impact of Russian strikes",
+          "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-11-28T18:18:41+00:00",
+          "summary": "Ukraine on Saturday said it would restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure, as Moscow steps up its bombardments ahead of winter. \"The idea is to maximize the difficulty that the Russians…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Lava @ Utica recap and highlights: Mandolese and Pickford steer Rocket to a win",
+          "url": "https://www.habseyesontheprize.com/lava-rocket-utica-comets-2026-11-27-recap-score-highlights-kevin-mandolese-bryce-pickford-steer-rocket-to-a-win/",
+          "source": "Habs Eyes on the Prize",
+          "section": "nhl",
+          "published": "2026-11-28T13:00:00+00:00",
+          "summary": "In a bit of a rare occurrence, the Laval Rocket entered their Friday night contest on a losing skid, having dropped their last two games, but they still sat four points clear at the top of the AHL’s North Division. The Rocket entered this contest a bit thin…",
+          "tags": []
+        },
+        {
+          "title": "Recap: Pastrnak injured, B’s lose to Toronto",
+          "url": "https://www.stanleycupofchowder.com/26-27-game-coverage/59839/recap-pastrnak-injured-bs-lose-to-toronto",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-11-27T21:55:58+00:00",
+          "summary": "It was more of the same for the Bruins on Friday afternoon, as some misplays on defense and a sputtering offense led to another home loss. This time, the Leafs got two goals from Morgan Reilly and one from Colton Sissons to turn an early 1-0 deficit into a…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "Leon Smith ends 16 years as Great Britain captain: ‘I had floods of tears’",
+          "url": "https://www.tennismajors.com/others-news/davis-cup-news/leon-smith-ends-16-years-as-great-britain-captain-i-had-floods-of-tears-867942.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-11-28T17:43:08+00:00",
+          "summary": "Leon Smith's time as Great Britain's Davis Cup captain ended on Saturday with a 2-0 semi-final loss to Spain in Bologna. He admitted he had cried earlier in the week and said British tennis was 'in a lot better place' than when he started in 2010.",
+          "tags": []
+        },
+        {
+          "title": "'Best in world' Alcaraz stars for Spain as GB miss out on Davis Cup final",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/cr0jxq709ngxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2026-11-28T14:43:43+00:00",
+          "summary": "Carlos Alcaraz says playing in the Davis Cup final will be \"one of the most important days in my life\" after Spain beat Great Britain 2-0.",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 86,
+  "sources_line": "BBC TENNIS, DARK READING, FRANCE 24 EUROPE, HABS EYES ON THE PRIZE, HACKER NEWS, KNOWBE4, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 9,
+      "low": 5,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 5,
+      "low": -1,
+      "conditions": "overcast"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-120705",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "name": "OSGeo GeoServer XML Injection Vulnerability",
+      "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or…",
+      "added": "2026-11-27",
+      "due": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+    },
+    {
+      "cve": "CVE-2026-129243",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+      "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a…",
+      "added": "2026-11-27",
+      "due": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+    },
+    {
+      "cve": "CVE-2026-136716",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+      "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of…",
+      "added": "2026-11-27",
+      "due": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-11-29",
+      "away": "VAN",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "IEB+ Argentina Open",
+        "start": "2026-11-22",
+        "end": "2026-11-30",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Next Gen ATP Finals presented by PIF",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Open BLS de Limoges",
+        "tour": "WTA",
+        "start": "2026-12-14",
+        "end": "2026-12-21",
+        "major": false
+      },
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-01",
+        "end": "2027-01-12",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -9
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "porter",
+        "en": "wearing, carrying, wear"
+      },
+      {
+        "fr": "belge",
+        "en": "Belgian, belgium's"
+      },
+      {
+        "fr": "à l'heure",
+        "en": "on time, in time, punctual"
+      }
+    ],
+    "quiz": {
+      "fr": "porter",
+      "en": "wearing, carrying, wear"
+    }
+  },
+  "counts": {
+    "stories": 13,
+    "kev": 3
+  }
+}
