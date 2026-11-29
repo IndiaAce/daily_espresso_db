@@ -1,0 +1,312 @@
+{
+  "date": "2026-11-29",
+  "date_long": "Sunday, November 29, 2026",
+  "date_mast": "SUNDAY 29 NOVEMBER 2026",
+  "built_at": "2026-11-29T19:06:02.131190+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": []
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Your family should have a shared two-factor authentication code",
+          "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+          "source": "Hacker News",
+          "section": "ai",
+          "published": "2026-11-29T13:02:00+00:00",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "datasette-charts-pie 0.1a0",
+          "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-11-28T06:28:23+00:00",
+          "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette…",
+          "tags": []
+        },
+        {
+          "title": "datasette-mcp 0.4",
+          "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-11-27T00:26:17+00:00",
+          "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "'It's dark in the land of the Enlightenment': What French student slogans reveal about an era and a generation",
+          "url": "https://www.lemonde.fr/en/opinion/article/2026/11/29/it-s-dark-in-the-land-of-the-enlightenment-what-french-student-slogans-reveal-about-an-era-and-a-generation_6791413_23.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-11-29T18:00:03+00:00",
+          "summary": "Young French students have often shown linguistic virtuosity in expressing their ideas and demands in slogans used at protests in recent weeks. Historians, philosophers and writers analyze the phrases, which also reveal a generation's desire to escape from a…",
+          "tags": []
+        },
+        {
+          "title": "Switzerland votes to ease restrictions on weapons exports",
+          "url": "https://www.lemonde.fr/en/international/article/2026/11/29/switzerland-votes-to-ease-restrictions-on-weapons-exports_6791347_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-11-29T15:15:09+00:00",
+          "summary": "The amendments allow Switzerland to export military materiel to 36 named partner countries even during an international conflict, provided they do not grant a military advantage.",
+          "tags": []
+        },
+        {
+          "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+          "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Europe",
+          "section": "france",
+          "published": "2026-11-29T17:36:28+00:00",
+          "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Laval @ Syracuse recap & highlights: Kaapo Kähkönen’s gem nets the Rocket a point in OT loss",
+          "url": "https://www.habseyesontheprize.com/laval-rocket-syracuse-crunchs-2026-11-29-recap-score-highlights-kaapo-kahkonens-gem-nets-the-rocket-a-point-in-ot-loss-tyler-thorpe/",
+          "source": "Habs Eyes on the Prize",
+          "section": "nhl",
+          "published": "2026-11-29T13:00:00+00:00",
+          "summary": "While their parent club was losing their shirts in Las Vegas, the Laval Rocket continued their trek down I90 in New York, making a second stop in Central New York for a game with the Syracuse Crunch. The Rocket ended their small losing skid on Friday night…",
+          "tags": []
+        },
+        {
+          "title": "Preview: TEMPLATE to use for the future",
+          "url": "https://www.stanleycupofchowder.com/26-27-game-coverage/59851/preview-template-to-use-for-the-future",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-11-29T12:00:00+00:00",
+          "summary": "Just the facts Know your enemy Game notes See ya tonight? This evening? This late afternoon? Either way, just be there.",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "Musetti beats ailing Jodar to give Italy the lead in Davis Cup final",
+          "url": "https://www.tennismajors.com/others-news/davis-cup-news/musetti-beats-ailing-jodar-to-give-italy-the-lead-in-davis-cup-final-867972.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-11-29T17:30:38+00:00",
+          "summary": "Lorenzo Musetti came back from a set and 0-2 down to beat an injured Rafael Jodar 6-7 (4), 6-2, 6-1 and give Italy a 1-0 lead over Spain in the Davis Cup final in Bologna. Spain now have no room for error: Carlos Alcaraz must beat Flavio Cobolli in the second…",
+          "tags": []
+        },
+        {
+          "title": "GB's Smith ends captaincy 'I could only dream of' - and Trotman is likely replacement",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/cqlym4j2g7evo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2026-11-29T09:01:32+00:00",
+          "summary": "Leon Smith looks back at his time as Britain's Davis Cup captain, including their stunning 2015 triumph.",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 87,
+  "sources_line": "BBC EUROPE, BBC TENNIS, HABS EYES ON THE PRIZE, HACKER NEWS, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 13,
+      "low": 5,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 9,
+      "low": 4,
+      "conditions": "light rain"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-120705",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "name": "OSGeo GeoServer XML Injection Vulnerability",
+      "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or…",
+      "added": "2026-11-27",
+      "due": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+    },
+    {
+      "cve": "CVE-2026-129243",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+      "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a…",
+      "added": "2026-11-27",
+      "due": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+    },
+    {
+      "cve": "CVE-2026-136716",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+      "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of…",
+      "added": "2026-11-27",
+      "due": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-11-29",
+      "away": "VAN",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "IEB+ Argentina Open",
+        "start": "2026-11-22",
+        "end": "2026-11-30",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Next Gen ATP Finals presented by PIF",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Open BLS de Limoges",
+        "tour": "WTA",
+        "start": "2026-12-14",
+        "end": "2026-12-21",
+        "major": false
+      },
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-01",
+        "end": "2027-01-12",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -10
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "rapide",
+        "en": "fast, quickest"
+      },
+      {
+        "fr": "y sommes",
+        "en": "are"
+      },
+      {
+        "fr": "mauvais",
+        "en": "bad, wrong"
+      }
+    ],
+    "quiz": {
+      "fr": "rapide",
+      "en": "fast, quickest"
+    }
+  },
+  "counts": {
+    "stories": 10,
+    "kev": 3
+  }
+}
