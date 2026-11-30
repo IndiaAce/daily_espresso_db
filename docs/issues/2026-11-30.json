@@ -1,0 +1,347 @@
+{
+  "date": "2026-11-30",
+  "date_long": "Monday, November 30, 2026",
+  "date_mast": "MONDAY 30 NOVEMBER 2026",
+  "built_at": "2026-11-30T23:59:05.129810+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+          "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-11-30T15:16:38+00:00",
+          "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some…",
+          "tags": []
+        },
+        {
+          "title": "Too Busy for Cybersecurity? 6 Micro-Habits That Take Under 5 Minutes to Secure Your Digital Life",
+          "url": "https://blog.knowbe4.com/cybersecurity-micro-habits-secure-digital-life",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-11-30T20:01:44+00:00",
+          "summary": "Computer Security Day is Nov. 30, and cyberattackers aren't waiting for anyone's calendar to clear.",
+          "tags": []
+        },
+        {
+          "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+          "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-11-30T12:23:02+00:00",
+          "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late…",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Week Progress",
+          "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-11-30T19:57:27+00:00",
+          "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I…",
+          "tags": []
+        },
+        {
+          "title": "State of Open Source on Hugging Face: Fall 2026",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "source": "Hugging Face",
+          "section": "ai",
+          "published": "2026-11-30T22:15:02+00:00",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "source": "OpenAI",
+          "section": "ai",
+          "published": "2026-11-30T08:00:00+00:00",
+          "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Judge temporarily halts execution of US military base shooter",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/01/judge-temporarily-halts-execution-of-us-military-base-shooter_6792238_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-11-30T23:31:16+00:00",
+          "summary": "Former Army psychiatrist Nidal Hasan, convicted of killing 13 people during a 2009 attack at Fort Hood in Texas, was to be executed by firing squad on Thursday, the US military’s first execution since 1961 and its first by firing squad since World War II. But…",
+          "tags": []
+        },
+        {
+          "title": "In Sweden, Kristersson remains prime minister despite election defeat",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/01/in-sweden-kristersson-remains-prime-minister-despite-election-defeat_6792205_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-11-30T23:03:55+00:00",
+          "summary": "Although the center-left opposition won the September 13 elections, it was unable to form a coalition. Ulf Kristersson was reelected prime minister on Monday, leading a minority right-wing government whose ability to act will depend on far-right support.",
+          "tags": []
+        },
+        {
+          "title": "Vox repatriation scheme may create some tension in PP coalition talks, expert says",
+          "url": "https://www.france24.com/en/tv-shows/a-propos/20261130-vox-repatriation-scheme-may-create-some-tension-in-pp-coalition-talks-expert-says",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-11-30T22:40:29+00:00",
+          "summary": "Negotiations are around the corner for Spain's centre-right People's party and far right Vox. Immigration and tighter border controls are seen dominating the talks: while Vox is pushing for mass deportations, the PP has taken a more cautious approach. FRANCE…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "If the Montreal Canadiens want to be contenders, they need to start acting like it",
+          "url": "https://www.habseyesontheprize.com/montreal-canadiens-want-to-be-contenders-they-need-to-start-acting-like-it-larkin-trade-playoffs/",
+          "source": "Habs Eyes on the Prize",
+          "section": "nhl",
+          "published": "2026-11-30T13:00:00+00:00",
+          "summary": "When the Montreal Canadiens acquired Dylan Larkin, the praise was almost immediate. Regardless of how you felt about Michael Hage, it was obvious that the team on the ice was better and they were two games removed from defeating the Stanley Cup champion…",
+          "tags": []
+        },
+        {
+          "title": "Public Skate: Bruins vs. Canucks",
+          "url": "https://www.stanleycupofchowder.com/gameday-open-threads/59854/public-skate-bruins-vs-canucks",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-11-29T19:30:00+00:00",
+          "summary": "Welcome to Sunday Evening Hockey, folks! Hopefully you’ve gotten the most out of this last weekend in November, balancing Thanksgiving preparations/recovery against “oh no, we have to get our Christmas decorations up!” The Bruins sure could use a win, with…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "Alcaraz finds Davis Cup in the same place almost every year ‘a little bit weird’",
+          "url": "https://www.tennismajors.com/others-news/davis-cup-news/alcaraz-finds-davis-cup-in-the-same-place-almost-every-year-a-little-bit-weird-868035.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-11-30T06:02:40+00:00",
+          "summary": "After Spain's 2-1 loss to Italy in the Davis Cup final in Bologna, Carlos Alcaraz said that playing the Final 8 in the same place almost every year \"feels a little bit weird\", adding his voice to the debate on the host nation's advantage.",
+          "tags": []
+        },
+        {
+          "title": "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2026-11-29T23:53:23+00:00",
+          "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 88,
+  "sources_line": "BBC TENNIS, FRANCE 24 EUROPE, HABS EYES ON THE PRIZE, HUGGING FACE, KNOWBE4, LE MONDE, OPENAI, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 15,
+      "low": 2,
+      "conditions": "rain"
+    },
+    {
+      "code": "PAR",
+      "high": 7,
+      "low": 4,
+      "conditions": "light rain"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-125160",
+      "vendor": "TYPO3",
+      "product": "TYPO3 CMS",
+      "name": "TYPO3 CMS Information Disclosure Vulnerability",
+      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of…",
+      "added": "2026-11-30",
+      "due": "2026-12-14",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+    },
+    {
+      "cve": "CVE-2026-61500",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from…",
+      "added": "2026-11-30",
+      "due": "2026-12-03",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+    },
+    {
+      "cve": "CVE-2026-120705",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "name": "OSGeo GeoServer XML Injection Vulnerability",
+      "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or…",
+      "added": "2026-11-27",
+      "due": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-01",
+      "away": "COL",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Open Angers Loire Trélazé",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Quito Open",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Next Gen ATP Finals presented by PIF",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Open BLS de Limoges",
+        "tour": "WTA",
+        "start": "2026-12-14",
+        "end": "2026-12-21",
+        "major": false
+      },
+      {
+        "name": "Hobart International",
+        "tour": "WTA",
+        "start": "2027-01-09",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -11
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "supposer",
+        "en": "assume, (to) postulate, (to) presuppose"
+      },
+      {
+        "fr": "de la confiture",
+        "en": "jam"
+      },
+      {
+        "fr": "désolé",
+        "en": "sorry"
+      }
+    ],
+    "quiz": {
+      "fr": "supposer",
+      "en": "assume, (to) postulate, (to) presuppose"
+    }
+  },
+  "counts": {
+    "stories": 13,
+    "kev": 3
+  }
+}
