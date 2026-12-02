@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-02",
+  "date_long": "Wednesday, December 2, 2026",
+  "date_mast": "WEDNESDAY 2 DECEMBER 2026",
+  "built_at": "2026-12-02T08:42:25.349549+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "Protect Against Copy-and-Paste Attacks with ClickFix Simulations",
+          "url": "https://blog.knowbe4.com/clickfix-simulations-train-users",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-01T18:14:00+00:00",
+          "summary": "Misspelled sender. Mismatched link. Unexpected attachments. Your users know the phishing checklist.",
+          "tags": []
+        },
+        {
+          "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+          "url": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+          "source": "Dark Reading",
+          "section": "email_security",
+          "published": "2026-11-30T23:02:20+00:00",
+          "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+          "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-01T23:59:01+00:00",
+          "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format…",
+          "tags": []
+        },
+        {
+          "title": "datasette 1.0a46",
+          "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-01T23:08:10+00:00",
+          "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming…",
+          "tags": []
+        },
+        {
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "source": "OpenAI",
+          "section": "ai",
+          "published": "2026-12-01T16:30:00+00:00",
+          "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Alain Carpentier, French surgeon and pioneer of artificial hearts, dies at 93",
+          "url": "https://www.lemonde.fr/en/obituaries/article/2026/12/02/alain-carpentier-french-surgeon-and-pioneer-of-artificial-hearts-dies-at-93_6793492_15.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-02T07:29:27+00:00",
+          "summary": "The surgeon had founded the company Carmat with industrialist Jean-Luc Lagardère. The company marketed artificial hearts that he had developed after years of research.",
+          "tags": []
+        },
+        {
+          "title": "After the left's defeat in Spain, the EU has never been so right wing. What does that mean for the bloc?",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/02/after-the-left-s-defeat-in-spain-the-eu-has-never-been-so-right-wing-what-does-that-mean-for-the-bloc_6793460_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-02T04:30:05+00:00",
+          "summary": "Social Democrats now hold power in just three of the European Union's 27 member states. The far right already holds seats in seven governments across the continent, and elections in France, Italy, and Poland in 2027 could further bolster its influence.",
+          "tags": []
+        },
+        {
+          "title": "Massive Ukraine drone attack kills at least three people in Russia, authorities say",
+          "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-02T08:19:26+00:00",
+          "summary": "A massive Ukrainian attack killed at least three people in the Russian border region of Bryansk overnight when a drone hit a civilian vehicle, authorities said Wednesday. The drone wave comes a day after a Russian ballistic missile attack on Kyiv killed at…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Recap: Bruins fall to Avalanche, 6-3",
+          "url": "https://www.stanleycupofchowder.com/26-27-game-coverage/59894/recap-bruins-fall-to-avalanche-6-3",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-02T04:14:21+00:00",
+          "summary": "It started off as a dream night with Patrice Bergeron’s number retirement ceremony, then the Colorado Avalanche supplied a cold dose of reality. The Avs got a three-point night from Gabriel Landeskog and two goals from Cale Makar to pull away from the Bruins…",
+          "tags": []
+        },
+        {
+          "title": "Tuesday Habs Headlines: Demidov Returns",
+          "url": "https://www.habseyesontheprize.com/habs-headlines-demidov-returns-marie-philip-poulin-victoire-captain-simon-edvinsson-red-wings-michkov-flyers-situation/",
+          "source": "Habs Eyes on the Prize",
+          "section": "nhl",
+          "published": "2026-12-01T09:00:00+00:00",
+          "summary": "Montreal Canadiens News and Notes Ivan Demidov’s return will hopefully have a positive effect up and down the Canadiens’ lineup. [ The Athletic | Montreal Gazette ] Martin St-Louis is used to silencing doubters. [ Sportsnet ] The Habs’ skills competition will…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "December 2, 2001: The day Nicolas Escude won France its ninth Davis Cup title",
+          "url": "https://www.tennismajors.com/others-news/davis-cup-news/december-2-2001-the-day-escude-stunned-australia-to-secure-frances-9th-davis-cup-310685.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-02T11:30:00+00:00",
+          "summary": "Every day, Tennis Majors takes you back to the biggest moments in tennis history. On December 2, 2001, Nicolas Escude beat Wayne Arthurs to secure another Davis Cup title for France",
+          "tags": []
+        },
+        {
+          "title": "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/cq2e8x9mlyrro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2026-12-02T07:25:46+00:00",
+          "summary": "BBC Sport explores why a rising number of British women are heading to the US to play tennis in the college system.",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 89,
+  "sources_line": "BBC TENNIS, DARK READING, FRANCE 24 EUROPE, HABS EYES ON THE PRIZE, KNOWBE4, LE MONDE, OPENAI, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 6,
+      "low": -2,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 8,
+      "low": 7,
+      "conditions": "light rain"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-125160",
+      "vendor": "TYPO3",
+      "product": "TYPO3 CMS",
+      "name": "TYPO3 CMS Information Disclosure Vulnerability",
+      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of…",
+      "added": "2026-11-30",
+      "due": "2026-12-14",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+    },
+    {
+      "cve": "CVE-2026-61500",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from…",
+      "added": "2026-11-30",
+      "due": "2026-12-03",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+    },
+    {
+      "cve": "CVE-2026-120705",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "name": "OSGeo GeoServer XML Injection Vulnerability",
+      "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or…",
+      "added": "2026-11-27",
+      "due": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-05",
+      "away": "DET",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Open Angers Loire Trélazé",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Quito Open",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Next Gen ATP Finals presented by PIF",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Open BLS de Limoges",
+        "tour": "WTA",
+        "start": "2026-12-14",
+        "end": "2026-12-21",
+        "major": false
+      },
+      {
+        "name": "Hobart International",
+        "tour": "WTA",
+        "start": "2027-01-09",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -13
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "nez",
+        "en": "nose, headland"
+      },
+      {
+        "fr": "rat",
+        "en": "rat"
+      },
+      {
+        "fr": "vôtres",
+        "en": "yours"
+      }
+    ],
+    "quiz": {
+      "fr": "nez",
+      "en": "nose, headland"
+    }
+  },
+  "counts": {
+    "stories": 12,
+    "kev": 3
+  }
+}
