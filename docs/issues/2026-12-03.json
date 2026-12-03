@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-03",
+  "date_long": "Thursday, December 3, 2026",
+  "date_mast": "THURSDAY 3 DECEMBER 2026",
+  "built_at": "2026-12-03T13:13:59.411926+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "Patches Take Weeks, Here's What to Do Until Then",
+          "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-03T12:03:32+00:00",
+          "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through…",
+          "tags": []
+        },
+        {
+          "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+          "source": "BleepingComputer",
+          "section": "email_security",
+          "published": "2026-12-02T21:06:22+00:00",
+          "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock.",
+          "tags": []
+        },
+        {
+          "title": "Open Campus, Open Inbox: Why Attackers Target the Education Sector",
+          "url": "https://blog.knowbe4.com/attackers-target-education-sector-phishing",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-02T14:45:00+00:00",
+          "summary": "Lead Analysts : Maddhav Grandy, Prabhakaran R and Jeewan Singh Jalal",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Quoting Matthew Prince",
+          "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-03T05:06:41+00:00",
+          "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. …",
+          "tags": []
+        },
+        {
+          "title": "Datasette Charts: Datasette Advent Day 2",
+          "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-02T23:59:03+00:00",
+          "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore…",
+          "tags": []
+        },
+        {
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "source": "Hugging Face",
+          "section": "ai",
+          "published": "2026-12-03T05:01:31+00:00",
+          "summary": "",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "How France's future data centers could monopolize electricity and water resources",
+          "url": "https://www.lemonde.fr/en/les-decodeurs/article/2026/12/03/how-france-s-future-data-centers-could-monopolize-electricity-and-water-resources_6794086_8.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-03T11:50:15+00:00",
+          "summary": "'Blackout: The Hidden Side of Data Centers.' In collaboration with the NGO Data for Good, the laboratory Hubblo and the Investigate Europe consortium, Le Monde assessed the potential environmental footprint of all known data centers in France, particularly…",
+          "tags": []
+        },
+        {
+          "title": "The French presidential campaign's dangerous Trump-style drift",
+          "url": "https://www.lemonde.fr/en/opinion/article/2026/12/03/the-french-presidential-campaign-s-dangerous-trump-style-drift_6794054_23.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-03T11:48:58+00:00",
+          "summary": "The first weeks of the campaign season have been dominated by two candidates who embrace populist strategies. Jean-Luc Mélenchon and Marine Le Pen both consider the press an adversary to be fought, making it a key part of their 'anti-establishment' rhetoric.",
+          "tags": []
+        },
+        {
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Europe",
+          "section": "france",
+          "published": "2026-12-03T12:24:39+00:00",
+          "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Thursday Habs Headlines: Reinbacher and Xhekaj bright spots in current skid",
+          "url": "https://www.habseyesontheprize.com/habs-headlines-david-reinbacher-and-arber-xhekaj-bright-spots-in-current-skid-dylan-larkin-kaiden-guhle-jacob-fowler-molson-cup-simon-edvinsson-offer-sheet-pwhl-season/",
+          "source": "Habs Eyes on the Prize",
+          "section": "nhl",
+          "published": "2026-12-03T09:00:00+00:00",
+          "summary": "Montreal Canadiens news and notes The strong play of David Reinbacher and Arber Xhekaj is a bright spot in the team’s winless road trip. [ Montreal Gazette ] Why Reinbacher is ready for the next step and deserves a regular spot on the roster. [ Journal de…",
+          "tags": []
+        },
+        {
+          "title": "Public Skate: Bruins vs. Avalanche",
+          "url": "https://www.stanleycupofchowder.com/gameday-open-threads/59884/public-skate-bruins-vs-avalanche",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-01T21:00:00+00:00",
+          "summary": "Welcome to December, folks! A Bruins-Avalanche game is usually a pretty appealing affair on its own, but tonight, we get the bonus of Patrice Bergeron’s number retirement ceremony. Not bad for a Tuesday! The B’s aren’t exactly starting from a position of…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "December 3, 1995: The day Pete Sampras found his feet on clay and won the Davis Cup",
+          "url": "https://www.tennismajors.com/others-news/davis-cup-news/december-3-1995-the-day-pete-sampras-found-his-clay-feet-and-won-the-davis-cup-518630.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-03T13:13:00+00:00",
+          "summary": "Every day Tennis Majors takes you back in time to celebrate a great moment in tennis history. Today, we go back to 1995 to witness how Pete Sampras closed an exceptional weekend, defeating Yevgeny Kafelnikov to clinch the Davis Cup, having already won in…",
+          "tags": []
+        },
+        {
+          "title": "Shuker 'at ease' after calling time on career",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/c6kgdkwnwk47o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2026-12-01T14:14:18+00:00",
+          "summary": "Three-time Paralympic medallist Lucy Shuker says she feels \"at ease\" over her decision to retire from wheelchair tennis.",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 90,
+  "sources_line": "BBC EUROPE, BBC TENNIS, BLEEPINGCOMPUTER, HABS EYES ON THE PRIZE, HUGGING FACE, KNOWBE4, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 12,
+      "low": -1,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 11,
+      "low": 6,
+      "conditions": "overcast"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-125160",
+      "vendor": "TYPO3",
+      "product": "TYPO3 CMS",
+      "name": "TYPO3 CMS Information Disclosure Vulnerability",
+      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of…",
+      "added": "2026-11-30",
+      "due": "2026-12-14",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+    },
+    {
+      "cve": "CVE-2026-61500",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from…",
+      "added": "2026-11-30",
+      "due": "2026-12-03",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+    },
+    {
+      "cve": "CVE-2026-120705",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "name": "OSGeo GeoServer XML Injection Vulnerability",
+      "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or…",
+      "added": "2026-11-27",
+      "due": "2026-11-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-05",
+      "away": "DET",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Open Angers Loire Trélazé",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Quito Open",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Next Gen ATP Finals presented by PIF",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Open BLS de Limoges",
+        "tour": "WTA",
+        "start": "2026-12-14",
+        "end": "2026-12-21",
+        "major": false
+      },
+      {
+        "name": "Hobart International",
+        "tour": "WTA",
+        "start": "2027-01-09",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -14
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "groupe",
+        "en": "band, group, band's"
+      },
+      {
+        "fr": "sac à dos",
+        "en": "backpack"
+      },
+      {
+        "fr": "guide",
+        "en": "guides, guide, guidebook"
+      }
+    ],
+    "quiz": {
+      "fr": "groupe",
+      "en": "band, group, band's"
+    }
+  },
+  "counts": {
+    "stories": 13,
+    "kev": 3
+  }
+}
