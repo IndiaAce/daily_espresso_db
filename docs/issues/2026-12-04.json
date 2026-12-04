@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-04",
+  "date_long": "Friday, December 4, 2026",
+  "date_mast": "FRIDAY 4 DECEMBER 2026",
+  "built_at": "2026-12-04T19:39:53.255839+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "From Tool Sprawl to Autonomous Resilience: A CISO Blueprint for Securing the Human and AI Workforce",
+          "url": "https://blog.knowbe4.com/ciso-blueprint-securing-human-ai-workforce",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-04T16:00:01+00:00",
+          "summary": "How unifying threat detection, real-time coaching, and AI agent governance shifts organizational security from reactive compliance to measurable resilience.",
+          "tags": []
+        },
+        {
+          "title": "OpenEMR healthcare software bugs exploited for credential theft",
+          "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+          "source": "BleepingComputer",
+          "section": "email_security",
+          "published": "2026-12-04T13:05:24+00:00",
+          "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure.",
+          "tags": []
+        },
+        {
+          "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+          "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-04T07:26:58+00:00",
+          "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine…",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "November sponsors-only newsletter",
+          "url": "https://simonwillison.net/2026/Dec/4/november/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-04T18:48:52+00:00",
+          "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of…",
+          "tags": []
+        },
+        {
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "source": "OpenAI",
+          "section": "ai",
+          "published": "2026-12-04T16:00:00+00:00",
+          "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "tags": []
+        },
+        {
+          "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+          "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-03T23:59:21+00:00",
+          "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability…",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Trump's former national security advisor Bolton sentenced to six months in prison",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/04/trump-s-former-national-security-advisor-bolton-sentenced-to-six-months-in-prison_6795505_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-04T19:06:55+00:00",
+          "summary": "John Bolton was sentenced on Friday for mishandling classified information. Donald Trump welcomed the news in a post on Truth Social, calling his former aide a 'total sleazebag.'",
+          "tags": []
+        },
+        {
+          "title": "How many immigrants live in France? What the data say",
+          "url": "https://www.lemonde.fr/en/les-decodeurs/article/2026/12/04/how-many-immigrants-live-in-france-what-the-data-say_6795472_8.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-04T19:00:07+00:00",
+          "summary": "Whether they come to work, seek asylum or join family, immigrants have become a major dividing line between French parties ahead of the presidential election. Le Monde breaks down the key figures on immigration in France.",
+          "tags": []
+        },
+        {
+          "title": "Romania's 20 years in the EU: An unfinished European journey (part 1)",
+          "url": "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-1",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-04T16:35:27+00:00",
+          "summary": "In this edition of Europe Rendezvous, Armen Georgian travels to Romania, a vital eastern flank member state of the EU and NATO, as the country prepares to mark two decades in the European Union. In this first part, we focus in particular on Romania's defence…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Morning Skate: Shopping",
+          "url": "https://www.stanleycupofchowder.com/morning-skate-open-threads/59915/morning-skate-shopping",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-04T12:00:00+00:00",
+          "summary": "Happy Friday, folks! We’ve got another day to wait for the next Bruins game, with the B’s hosting the Detroit Red Wings at TD Garden tomorrow afternoon. Until then, we’ve got enough to keep us busy. Report: Fenway Sports Group tried to buy the Bruins In an…",
+          "tags": []
+        },
+        {
+          "title": "Friday Habs Headlines: Identifying problems and finding solutions on offence",
+          "url": "https://www.habseyesontheprize.com/montreal-canadiens-offensive-issues-simon-edvinsson-offer-sheet-match-detroit-red-wings-seattle-kraken-arber-xhekaj-fine-interference-matthew-mayich-asu-lawsuit-negligence-jesper-wallstedt-goalie-goal/",
+          "source": "Habs Eyes on the Prize",
+          "section": "nhl",
+          "published": "2026-12-04T09:00:00+00:00",
+          "summary": "Montreal Canadiens news and notes It’s been almost a decade since the Canadiens offensive output was this low. [ Journal de Montreal ] Some potential reasons why the Canadiens aren’t scoring. [ Journal de Montreal ] How much blame rests on the shoulders of…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "December 4, 1985: The day John McEnroe was enraged by Zivojinovic’s sandwich break",
+          "url": "https://www.tennismajors.com/australian-open-news/december-4-1985-zivojinovics-snack-break-enrages-mcenroe-311091.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-04T08:00:00+00:00",
+          "summary": "Every day, Tennis Majors loks back to a momentous day in tennis history. On December 4, 1985, Yugoslavian Slobodan Zivojinovic riled the ever-tempestuous John McEnroe - with a mid-match sandwich. Find out how it happened",
+          "tags": []
+        },
+        {
+          "title": "Kyrgios to return from doping ban on 12 December",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/cj4gn0lqr07vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2026-12-04T07:37:33+00:00",
+          "summary": "Nick Kyrgios is set to make his return from a doping ban at an inaugural state versus state competition in Melbourne on 12 December.",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 91,
+  "sources_line": "BBC TENNIS, BLEEPINGCOMPUTER, FRANCE 24 EUROPE, HABS EYES ON THE PRIZE, KNOWBE4, LE MONDE, OPENAI, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 12,
+      "low": 4,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 8,
+      "low": 6,
+      "conditions": "light rain"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform…",
+      "added": "2026-12-04",
+      "due": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server…",
+      "added": "2026-12-04",
+      "due": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to…",
+      "added": "2026-12-04",
+      "due": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-05",
+      "away": "DET",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Open Angers Loire Trélazé",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Quito Open",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Next Gen ATP Finals presented by PIF",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Open BLS de Limoges",
+        "tour": "WTA",
+        "start": "2026-12-14",
+        "end": "2026-12-21",
+        "major": false
+      },
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-01",
+        "end": "2027-01-12",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -15
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "essayé",
+        "en": "tried, tried on, tried out"
+      },
+      {
+        "fr": "voilier",
+        "en": "sailboat"
+      },
+      {
+        "fr": "Italie",
+        "en": "Italy"
+      }
+    ],
+    "quiz": {
+      "fr": "essayé",
+      "en": "tried, tried on, tried out"
+    }
+  },
+  "counts": {
+    "stories": 13,
+    "kev": 3
+  }
+}
