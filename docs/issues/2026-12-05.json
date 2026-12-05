@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-05",
+  "date_long": "Saturday, December 5, 2026",
+  "date_mast": "SATURDAY 5 DECEMBER 2026",
+  "built_at": "2026-12-05T19:10:41.114499+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "Targeted by Design: 1Password Users Hit by Impersonation Phishing Right Before the Breach Went Public",
+          "url": "https://blog.knowbe4.com/1password-impersonation-phishing-breach-disclosure",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-04T13:00:00+00:00",
+          "summary": "Lead Analyst : Cameron Sweeney",
+          "tags": []
+        },
+        {
+          "title": "Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security",
+          "url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security",
+          "source": "Proofpoint",
+          "section": "email_security",
+          "published": "2026-12-03T11:13:24+00:00",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+          "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-03T12:34:55+00:00",
+          "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These…",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Quoting Joint statement from OpenAI and Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-05T18:13:53+00:00",
+          "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings…",
+          "tags": []
+        },
+        {
+          "title": "Quoting Lawrence Lessig",
+          "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-05T06:14:18+00:00",
+          "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done…",
+          "tags": []
+        },
+        {
+          "title": "Website where an animated cat generates your password",
+          "url": "https://www.catpassword.com",
+          "source": "Hacker News",
+          "section": "ai",
+          "published": "2026-12-05T13:49:49+00:00",
+          "summary": "",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Missiles, not mines: Why more and more ships are being attacked in the Strait of Hormuz",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/05/missiles-not-mines-why-more-and-more-ships-are-being-attacked-in-the-strait-of-hormuz_6796006_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-05T15:30:34+00:00",
+          "summary": "Despite deploying significant resources, the US military has struggled to secure the passage of commercial ships through the Strait of Hormuz. Contrary to Tehran's claims, vessels have not fallen victim to mines, but have instead been directly targeted by…",
+          "tags": []
+        },
+        {
+          "title": "France to halve number of tourist visas to Russians, says foreign minister",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/05/france-to-halve-number-of-tourist-visas-to-russians-says-foreign-minister_6796005_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-05T14:27:55+00:00",
+          "summary": "'We will strengthen France's checks on the movement of Russian diplomats within the Schengen area, and [...] halve the number of tourist visas delivered by France between 2025 and 2027,' Jean-Noël Barrot told journalists.",
+          "tags": []
+        },
+        {
+          "title": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
+          "url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-05T15:55:18+00:00",
+          "summary": "France and Britain have dismissed as a \"crude forgery\" a transcript of a purported phone call between their leaders about the need to keep the war in Ukraine going, accusing Russia of a \"new low\" aimed at distracting from peace efforts in Ukraine. The…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Public Skate: Bruins vs. Red Wings",
+          "url": "https://www.stanleycupofchowder.com/gameday-open-threads/59922/public-skate-bruins-vs-red-wings",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-05T17:00:00+00:00",
+          "summary": "Welcome to Saturday afternoon, folks! Hopefully your weekend has gotten off to a decent start and the Bruins will do their part to keep the good vibes rolling for you. Today will be the B’s last home game for a week, as they’ll travel to Florida for two games…",
+          "tags": []
+        },
+        {
+          "title": "Canadiens vs. Panthers: Game thread, lines, and how to watch",
+          "url": "https://www.habseyesontheprize.com/canadiens-panthers-2026-12-05-game-thread-lines-and-how-to-watch-tv-listings-online-stream/",
+          "source": "Habs Eyes on the Prize",
+          "section": "nhl",
+          "published": "2026-12-05T17:00:00+00:00",
+          "summary": "How to watch Game 30: Montreal Canadiens vs. Florida Panthers Start time: **1:00 PM EST / 11:00 AM PDT** In the Canadiens region: TSN2 (English), RDS (French) In the Panthers region: SCRIPPS Streaming: RDS, TSN+ (Canada), ESPN+ (USA) With a new game comes…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "Australian Open 2027: dates, draw, tickets and Opening Week schedule",
+          "url": "https://www.tennismajors.com/australian-open-news/australian-open-2027-dates-draw-tickets-and-opening-week-schedule-868098.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-05T13:44:08+00:00",
+          "summary": "The 2027 Australian Open runs from 10 to 31 January at Melbourne Park, with the draw on Thursday 14 January and Carlos Alcaraz and Elena Rybakina as defending champions. Here are the dates, ticket details, Opening Week charity matches, AO 1 Point Slam and AO…",
+          "tags": []
+        },
+        {
+          "title": "Elina Svitolina’s car-crash interview laid bare the strain of playing through war",
+          "url": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
+          "source": "Guardian Tennis",
+          "section": "tennis",
+          "published": "2026-12-05T15:46:03+00:00",
+          "summary": "Elina Svitolina’s interview on Ukrainian TV about her split from Gaël Monfils has alienated fans. It also lays bare the strain of playing on while Ukraine is under attack Tennis is no stranger to the epic meltdown. But Elina Svitolina’s car-crash interview on…",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 92,
+  "sources_line": "FRANCE 24 EUROPE, GUARDIAN TENNIS, HABS EYES ON THE PRIZE, HACKER NEWS, KNOWBE4, LE MONDE, PROOFPOINT, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 15,
+      "low": 4,
+      "conditions": "rain"
+    },
+    {
+      "code": "PAR",
+      "high": 7,
+      "low": 5,
+      "conditions": "light rain"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform…",
+      "added": "2026-12-04",
+      "due": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server…",
+      "added": "2026-12-04",
+      "due": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to…",
+      "added": "2026-12-04",
+      "due": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-08",
+      "away": "BOS",
+      "home": "FLA"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Open Angers Loire Trélazé",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Quito Open",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Next Gen ATP Finals presented by PIF",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Open BLS de Limoges",
+        "tour": "WTA",
+        "start": "2026-12-14",
+        "end": "2026-12-21",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-02",
+        "end": "2027-01-11",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -16
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "vas",
+        "en": "going, are going to, go"
+      },
+      {
+        "fr": "chéri",
+        "en": "sweetheart, darling, love"
+      },
+      {
+        "fr": "automne",
+        "en": "fall, autumn"
+      }
+    ],
+    "quiz": {
+      "fr": "vas",
+      "en": "going, are going to, go"
+    }
+  },
+  "counts": {
+    "stories": 13,
+    "kev": 3
+  }
+}
