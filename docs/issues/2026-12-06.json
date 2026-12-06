@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-06",
+  "date_long": "Sunday, December 6, 2026",
+  "date_mast": "SUNDAY 6 DECEMBER 2026",
+  "built_at": "2026-12-06T19:08:57.541673+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "How to Read the 2026 Gartner® 2026 Magic Quadrant™ and Critical Capabilities for Email Security Reports",
+          "url": "https://blog.knowbe4.com/gartner-magic-quadrant-email-security-evaluate-vendors",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-03T16:05:26+00:00",
+          "summary": "Every vendor says they stop the vast majority of threats. Most integrated cloud email security (ICES) vendors are even throwing behavioral AI around as if it is unique to them. But not all AI is created equal. That leads to differing levels of true inbound…",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-05T23:57:34+00:00",
+          "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette…",
+          "tags": []
+        },
+        {
+          "title": "datasette-llm 0.2a0",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-05T23:12:52+00:00",
+          "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This…",
+          "tags": []
+        },
+        {
+          "title": "Cracking the cryptogram in a Zürich law firm's window",
+          "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+          "source": "Hacker News",
+          "section": "ai",
+          "published": "2026-12-06T16:20:37+00:00",
+          "summary": "",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "2027 French presidential election poll: Marine Le Pen's base weakens as David Lisnard gains ground",
+          "url": "https://www.lemonde.fr/en/politics/article/2026/12/06/2027-french-presidential-election-poll-marine-le-pen-s-base-weakens-as-david-lisnard-gains-ground_6796594_5.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-06T17:01:05+00:00",
+          "summary": "As France's presidential election approaches, our second poll once again highlights the dominance of far-right Rassemblement National's Marine Le Pen and radical left La France Insoumise's Jean-Luc Mélenchon. Right-wing and centrist parties are fiercely…",
+          "tags": []
+        },
+        {
+          "title": "Pakistan officials say militants took 23 hostages in mine attack",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/06/pakistan-officials-say-militants-took-23-hostages-in-mine-attack_6796561_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-06T15:58:33+00:00",
+          "summary": "Pakistan's foreign ministry said on Saturday that one Australian and two South Africans were among the fatalities from the assault, claimed by the Balochistan Liberation Front.",
+          "tags": []
+        },
+        {
+          "title": "Europe has 'no intention' of blockading Russia's Kaliningrad exclave, French FM says",
+          "url": "https://www.france24.com/en/europe/20261206-europe-has-no-intention-of-blockading-russia-kaliningrad-says-french-fm",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-06T12:45:25+00:00",
+          "summary": "Europe has no intention of imposing a blockade on the Russian exclave of Kaliningrad, French Minister Jean-Noël Barrot said Sunday during a visit to neighbouring Lithuania. He dismissed allegations that the French and British leaders had voiced hopes of…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Victoire vs. Havoc recap & highlights: Desbiens backstops Montreal to cap banner night",
+          "url": "https://www.habseyesontheprize.com/victoire-vs-havoc-recap-highlights-desbiens-backstops-montreal-to-cap-banner-night-pwhl/",
+          "source": "Habs Eyes on the Prize",
+          "section": "nhl",
+          "published": "2026-12-06T15:00:00+00:00",
+          "summary": "Ann-Renée Desbiens made 24 saves, including two point blank in the final seconds, as the Montreal Victoire defeated the Hamilton Havoc 1-0 in front of a sold-out Place Bell to start their 2026-27 season. Jessie Eldridge scored the game’s only goal on the…",
+          "tags": []
+        },
+        {
+          "title": "Preview: Bruins host Detroit in Atlantic showdown",
+          "url": "https://www.stanleycupofchowder.com/26-27-game-coverage/59919/preview-bruins-host-detroit-in-atlantic-showdown",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-05T12:00:00+00:00",
+          "summary": "Just the facts Know your enemy Game notes See ya this afternoon!",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "Emerson Jones, Sweeny, Basavareddy: the first six Australian Open 2027 wildcards",
+          "url": "https://www.tennismajors.com/atp/emerson-jones-sweeny-basavareddy-the-first-six-australian-open-2027-wildcards-868132.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-06T16:03:36+00:00",
+          "summary": "Tennis Australia has handed out its first main-draw wildcards for Melbourne: two Australians from the Pro Tour race, two Asian players from the Asia-Pacific play-off in Chengdu and two Americans from the USTA challenge. The main draw starts on January 17.",
+          "tags": []
+        },
+        {
+          "title": "Sports quiz of the week: big fights, big screens and a big Hollywood star",
+          "url": "https://www.theguardian.com/sport/2026/dec/04/sports-quiz-week-football-rugby-tennis-cricket-nfl-darts-boxing-f1",
+          "source": "Guardian Tennis",
+          "section": "tennis",
+          "published": "2026-12-04T08:00:40+00:00",
+          "summary": "Have you followed the big stories in football, rugby union, tennis, cricket, NFL, darts, boxing, motor sport? Continue reading...",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 93,
+  "sources_line": "FRANCE 24 EUROPE, GUARDIAN TENNIS, HABS EYES ON THE PRIZE, HACKER NEWS, KNOWBE4, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 5,
+      "low": 0,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 5,
+      "low": 2,
+      "conditions": "light rain"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform…",
+      "added": "2026-12-04",
+      "due": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server…",
+      "added": "2026-12-04",
+      "due": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to…",
+      "added": "2026-12-04",
+      "due": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-08",
+      "away": "BOS",
+      "home": "FLA"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Open Angers Loire Trélazé",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Quito Open",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Next Gen ATP Finals presented by PIF",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Open BLS de Limoges",
+        "tour": "WTA",
+        "start": "2026-12-14",
+        "end": "2026-12-21",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-02",
+        "end": "2027-01-11",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -17
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "adores",
+        "en": "love"
+      },
+      {
+        "fr": "premier",
+        "en": "first, first-rate, initial"
+      },
+      {
+        "fr": "n'y avait",
+        "en": "there was not, there were not, there wasn't"
+      }
+    ],
+    "quiz": {
+      "fr": "adores",
+      "en": "love"
+    }
+  },
+  "counts": {
+    "stories": 11,
+    "kev": 3
+  }
+}
