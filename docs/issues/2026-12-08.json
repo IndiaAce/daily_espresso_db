@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "date_long": "Tuesday, December 8, 2026",
   "date_mast": "TUESDAY 8 DECEMBER 2026",
-  "built_at": "2026-12-08T00:25:59.241893+00:00",
+  "built_at": "2026-12-08T22:17:25.925061+00:00",
   "masthead": {
     "tagline": "Five things, no scrolling",
     "edition": "Vol. I"
@@ -13,30 +13,30 @@
       "label": "Email Security",
       "stories": [
         {
-          "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-          "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+          "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+          "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
           "source": "The Hacker News",
           "section": "email_security",
-          "published": "2026-12-07T16:12:42+00:00",
-          "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's…",
+          "published": "2026-12-08T12:50:20+00:00",
+          "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys…",
           "tags": []
         },
         {
-          "title": "HashiCorp GitHub breach exposes keys used to publish software",
-          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-          "source": "BleepingComputer",
+          "title": "CyberheistNews Vol 16 #48 Protect Against Copy-and-Paste Attacks with ClickFix Simulations",
+          "url": "https://blog.knowbe4.com/cyberheistnews-vol-16-48-protect-against-copy-and-paste-attacks-with-clickfix-simulations",
+          "source": "KnowBe4",
           "section": "email_security",
-          "published": "2026-12-07T18:25:28+00:00",
-          "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials.",
+          "published": "2026-12-08T17:00:00+00:00",
+          "summary": "",
           "tags": []
         },
         {
-          "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
-          "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-          "source": "Dark Reading",
+          "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+          "source": "The Hacker News",
           "section": "email_security",
-          "published": "2026-12-07T21:35:47+00:00",
-          "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+          "published": "2026-12-08T06:10:57+00:00",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as…",
           "tags": []
         }
       ]
@@ -46,30 +46,30 @@
       "label": "AI / ML Research",
       "stories": [
         {
-          "title": "A web app for running live transcription through Cohere Transcribe 2",
-          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "title": "Quoting Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
           "source": "Simon Willison",
           "section": "ai",
-          "published": "2026-12-07T21:46:56+00:00",
-          "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades…",
+          "published": "2026-12-08T19:17:25+00:00",
+          "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards…",
           "tags": []
         },
         {
-          "title": "LLM UI Smells & How to Avoid Them",
-          "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-          "source": "Simon Willison",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "source": "OpenAI",
           "section": "ai",
-          "published": "2026-12-07T05:33:18+00:00",
-          "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells…",
+          "published": "2026-12-08T18:00:00+00:00",
+          "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
           "tags": []
         },
         {
-          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-          "source": "Google AI",
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "url": "https://huggingface.co/blog/allenai/specter3",
+          "source": "Hugging Face",
           "section": "ai",
-          "published": "2026-12-07T18:00:00+00:00",
-          "summary": "Abstract intersecting boxes",
+          "published": "2026-12-08T20:06:21+00:00",
+          "summary": "",
           "tags": []
         }
       ]
@@ -79,30 +79,30 @@
       "label": "France & Europe",
       "stories": [
         {
-          "title": "Teens charged with murder in killing of Chinese chef on NYC subway",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/08/teens-charged-with-murder-in-killing-of-chinese-chef-on-nyc-subway_6798079_4.html",
+          "title": "US indicts Megaspeed intermediary in Chinese Nvidia chip scam",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/08/us-indicts-megaspeed-intermediary-in-chinese-nvidia-chip-scam_6798781_4.html",
           "source": "Le Monde",
           "section": "france",
-          "published": "2026-12-07T23:54:20+00:00",
-          "summary": "Two boys, 13 and 17, are charged with murder for allegedly beating Liang Jiecai to death on November 25. The attacks have sparked protests in New York and a demand for punishment from Beijing.",
+          "published": "2026-12-08T20:41:52+00:00",
+          "summary": "The US Justice Department announced charges against Shuwei 'Sam' Shao, a Chinese national who allegedly 'coordinated the shipment of Nvidia GPUs to China and used his companies as a front to conceal that server orders he placed were on behalf of Megaspeed and…",
           "tags": []
         },
         {
-          "title": "Germany on the brink of historic vote that could bring first far-right regional leader to power",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/08/germany-on-the-brink-of-historic-vote-that-could-bring-first-far-right-regional-leader-to-power_6798046_4.html",
-          "source": "Le Monde",
+          "title": "French PM forces social security bill through parliament without vote",
+          "url": "https://www.france24.com/en/france/20261208-french-pm-forces-social-security-bill-through-parliament-without-vote",
+          "source": "France 24",
           "section": "france",
-          "published": "2026-12-07T23:25:41+00:00",
-          "summary": "After leading in regional elections on September 6, the Alternative für Deutschland candidate could be elected 'minister-president' of Saxony-Anhalt on Tuesday, December 8.",
+          "published": "2026-12-08T16:04:05+00:00",
+          "summary": "French Prime Minister Sébastien Lecornu on Tuesday forced a 2027 social security bill through parliament without a vote after weeks of discussions in a deadlocked lower house. National Rally leader Marine Le Pen, who has the ‌largest single party in…",
           "tags": []
         },
         {
-          "title": "UK sets May 2027 start date for sweeping social media ban on under-16s",
-          "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
-          "source": "France 24 Europe",
+          "title": "Leading feminist magazine 'Emma' bows out in Germany after 50 years",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/08/leading-feminist-magazine-emma-bows-out-in-germany-after-50-years_6798779_4.html",
+          "source": "Le Monde",
           "section": "france",
-          "published": "2026-12-07T22:52:37+00:00",
-          "summary": "Britain will ban children under 16 from accessing social media from May 26, 2027, the government said on Monday, joining a growing number of countries restricting children's access to online platforms. The ban will cover platforms including TikTok, Instagram…",
+          "published": "2026-12-08T19:00:03+00:00",
+          "summary": "'Emma,' Germany's trailblazing feminist magazine, published its last issue on December 8, hit by an aging readership and the lack of a successor to its outspoken founder, Alice Schwarzer.",
           "tags": []
         }
       ]
@@ -112,12 +112,12 @@
       "label": "NHL",
       "stories": [
         {
-          "title": "Morning Skate: Snowbirds",
-          "url": "https://www.stanleycupofchowder.com/morning-skate-open-threads/59926/morning-skate-snowbirds",
+          "title": "Public Skate: Bruins vs. Panthers",
+          "url": "https://www.stanleycupofchowder.com/gameday-open-threads/59937/public-skate-bruins-vs-panthers",
           "source": "Stanley Cup of Chowder",
           "section": "nhl",
-          "published": "2026-12-07T12:00:00+00:00",
-          "summary": "Welcome to a new week, folks! The Bruins won their only game of the weekend, a 6-3 victory over the Detroit Red Wings on Saturday afternoon. That win was preceded by a great line-up read/pump-up speech from Boston Red Sox pitcher Payton Tolle: It took that…",
+          "published": "2026-12-08T22:00:00+00:00",
+          "summary": "Welcome to another night of Bruins hockey, folks! The B’s will be looking to build off of Saturday’s 6-3 win over the Detroit Red Wings, while the Panthers look to bounce back after their weekend loss to Montreal. This is a healthier and better Panthers team…",
           "tags": []
         }
       ]
@@ -127,12 +127,12 @@
       "label": "Tennis",
       "stories": [
         {
-          "title": "Griekspoor replaces Tsitsipas at UTS Gothenburg, will face Humbert in the quarterfinals",
-          "url": "https://www.tennismajors.com/uts-news/griekspoor-replaces-tsitsipas-at-uts-gothenburg-will-face-humbert-in-the-quarterfinals-868154.html",
+          "title": "“Nothing to worry about”: Fonseca pulls out of São Paulo exhibition against Alcaraz with left knee problem",
+          "url": "https://www.tennismajors.com/atp/nothing-to-worry-about-fonseca-pulls-out-of-sao-paulo-exhibition-against-alcaraz-with-left-knee-problem-868169.html",
           "source": "Tennis Majors",
           "section": "tennis",
-          "published": "2026-12-07T13:35:47+00:00",
-          "summary": "Still short of preparation after the shoulder pain that ended his season, the Greek pulls out of the season-ending Super Stage on Dec. 12-13. The Dutchman, who played UTS Rio in July, takes his place in the draw.",
+          "published": "2026-12-08T16:25:11+00:00",
+          "summary": "Joao Fonseca will not face Carlos Alcaraz at the São Paulo Super Match on Saturday, December 12, because of discomfort in his left knee. The Brazilian says it will not keep him out of Australia, and 17-year-old Guto Miguel takes his place.",
           "tags": []
         },
         {
@@ -148,17 +148,17 @@
     }
   },
   "edition_no": 94,
-  "sources_line": "BBC TENNIS, BLEEPINGCOMPUTER, DARK READING, FRANCE 24 EUROPE, GOOGLE AI, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "sources_line": "BBC TENNIS, FRANCE 24, HUGGING FACE, KNOWBE4, LE MONDE, OPENAI, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
   "weather": [
     {
       "code": "BOS",
-      "high": 20,
-      "low": 3,
-      "conditions": "light rain"
+      "high": 8,
+      "low": 1,
+      "conditions": "overcast"
     },
     {
       "code": "PAR",
-      "high": 5,
+      "high": 4,
       "low": 0,
       "conditions": "light rain"
     }
