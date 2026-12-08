@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-08",
+  "date_long": "Tuesday, December 8, 2026",
+  "date_mast": "TUESDAY 8 DECEMBER 2026",
+  "built_at": "2026-12-08T00:25:59.241893+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+          "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-07T16:12:42+00:00",
+          "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's…",
+          "tags": []
+        },
+        {
+          "title": "HashiCorp GitHub breach exposes keys used to publish software",
+          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+          "source": "BleepingComputer",
+          "section": "email_security",
+          "published": "2026-12-07T18:25:28+00:00",
+          "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials.",
+          "tags": []
+        },
+        {
+          "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+          "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+          "source": "Dark Reading",
+          "section": "email_security",
+          "published": "2026-12-07T21:35:47+00:00",
+          "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "A web app for running live transcription through Cohere Transcribe 2",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-07T21:46:56+00:00",
+          "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades…",
+          "tags": []
+        },
+        {
+          "title": "LLM UI Smells & How to Avoid Them",
+          "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-07T05:33:18+00:00",
+          "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells…",
+          "tags": []
+        },
+        {
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "source": "Google AI",
+          "section": "ai",
+          "published": "2026-12-07T18:00:00+00:00",
+          "summary": "Abstract intersecting boxes",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Teens charged with murder in killing of Chinese chef on NYC subway",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/08/teens-charged-with-murder-in-killing-of-chinese-chef-on-nyc-subway_6798079_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-07T23:54:20+00:00",
+          "summary": "Two boys, 13 and 17, are charged with murder for allegedly beating Liang Jiecai to death on November 25. The attacks have sparked protests in New York and a demand for punishment from Beijing.",
+          "tags": []
+        },
+        {
+          "title": "Germany on the brink of historic vote that could bring first far-right regional leader to power",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/08/germany-on-the-brink-of-historic-vote-that-could-bring-first-far-right-regional-leader-to-power_6798046_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-07T23:25:41+00:00",
+          "summary": "After leading in regional elections on September 6, the Alternative für Deutschland candidate could be elected 'minister-president' of Saxony-Anhalt on Tuesday, December 8.",
+          "tags": []
+        },
+        {
+          "title": "UK sets May 2027 start date for sweeping social media ban on under-16s",
+          "url": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-07T22:52:37+00:00",
+          "summary": "Britain will ban children under 16 from accessing social media from May 26, 2027, the government said on Monday, joining a growing number of countries restricting children's access to online platforms. The ban will cover platforms including TikTok, Instagram…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Morning Skate: Snowbirds",
+          "url": "https://www.stanleycupofchowder.com/morning-skate-open-threads/59926/morning-skate-snowbirds",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-07T12:00:00+00:00",
+          "summary": "Welcome to a new week, folks! The Bruins won their only game of the weekend, a 6-3 victory over the Detroit Red Wings on Saturday afternoon. That win was preceded by a great line-up read/pump-up speech from Boston Red Sox pitcher Payton Tolle: It took that…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "Griekspoor replaces Tsitsipas at UTS Gothenburg, will face Humbert in the quarterfinals",
+          "url": "https://www.tennismajors.com/uts-news/griekspoor-replaces-tsitsipas-at-uts-gothenburg-will-face-humbert-in-the-quarterfinals-868154.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-07T13:35:47+00:00",
+          "summary": "Still short of preparation after the shoulder pain that ended his season, the Greek pulls out of the season-ending Super Stage on Dec. 12-13. The Dutchman, who played UTS Rio in July, takes his place in the draw.",
+          "tags": []
+        },
+        {
+          "title": "Kyrgios denies Cash claims of misogynistic abuse",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/cwp9dv8gv243o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2026-12-07T09:18:33+00:00",
+          "summary": "Nick Kyrgios denies allegations by Pat Cash that he subjected a female tennis player to \"unprovoked misogynistic abuse\" at a charity event.",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 94,
+  "sources_line": "BBC TENNIS, BLEEPINGCOMPUTER, DARK READING, FRANCE 24 EUROPE, GOOGLE AI, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 20,
+      "low": 3,
+      "conditions": "light rain"
+    },
+    {
+      "code": "PAR",
+      "high": 5,
+      "low": 0,
+      "conditions": "light rain"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-145693",
+      "vendor": "Microsoft",
+      "product": "Exchange Server",
+      "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by…",
+      "added": "2026-12-07",
+      "due": "2026-12-10",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+    },
+    {
+      "cve": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform…",
+      "added": "2026-12-04",
+      "due": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server…",
+      "added": "2026-12-04",
+      "due": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-08",
+      "away": "BOS",
+      "home": "FLA"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Open Angers Loire Trélazé",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Quito Open",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-11",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-01",
+        "end": "2027-01-12",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-02",
+        "end": "2027-01-11",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -19
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "marié",
+        "en": "groom, married"
+      },
+      {
+        "fr": "tous les jours",
+        "en": "every day, daily"
+      },
+      {
+        "fr": "allé",
+        "en": "traveled, went, gone"
+      }
+    ],
+    "quiz": {
+      "fr": "marié",
+      "en": "groom, married"
+    }
+  },
+  "counts": {
+    "stories": 12,
+    "kev": 3
+  }
+}
