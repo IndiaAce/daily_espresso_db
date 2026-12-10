@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-10",
+  "date_long": "Thursday, December 10, 2026",
+  "date_mast": "THURSDAY 10 DECEMBER 2026",
+  "built_at": "2026-12-10T01:23:40.438797+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+          "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-09T11:30:00+00:00",
+          "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and…",
+          "tags": []
+        },
+        {
+          "title": "Be Fast, Stay Calm: Cybersecurity Briefing for Leaders in 2027",
+          "url": "https://blog.knowbe4.com/ai-cybersecurity-2027-leaders-prepare",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-08T14:50:00+00:00",
+          "summary": "Last week I was asked to prepare a briefing for the heads of department of a large government organisation here in South Africa. The question was: when it comes to AI and cybersecurity, what should they prepare for, and look out for, in 2027? Unfortunately…",
+          "tags": []
+        },
+        {
+          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "source": "CISA Advisories",
+          "section": "email_security",
+          "published": "2026-12-07T12:00:00+00:00",
+          "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting)…",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-09T23:56:27+00:00",
+          "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted…",
+          "tags": []
+        },
+        {
+          "title": "datasette-llama-server-mac 1.1.1a0",
+          "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-09T22:58:54+00:00",
+          "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette +…",
+          "tags": []
+        },
+        {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "source": "OpenAI",
+          "section": "ai",
+          "published": "2026-12-09T18:00:00+00:00",
+          "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Israel's Eisenkot taps hawk Lieberman for defense, centrist Lapid for foreign affairs",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/10/israel-s-eisenkot-taps-hawk-lieberman-for-defense-centrist-lapid-for-foreign-affairs_6799962_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-10T00:42:30+00:00",
+          "summary": "The prime minister-designate also named Yair Golan, Israel's most prominent liberal, as minister for internal security, a role in which he is expected to crack down on extremist settlers in the West Bank. Increasingly confident of support, Eisenkot's bloc set…",
+          "tags": []
+        },
+        {
+          "title": "Nvidia boss Huang agrees to $1 salary, forfeits $189 million in stock",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/10/nvidia-boss-huang-agrees-to-1-salary-forfeits-189-million-in-stock_6799961_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-09T23:55:37+00:00",
+          "summary": "Jensen Huang, whose salary cut won't dent his multibillion-dollar fortune, resigned in November over reports of multiple extramarital affairs, including with a suspected Chinese spy and a senior Nvidia executive, then was reinstated less than two weeks later…",
+          "tags": []
+        },
+        {
+          "title": "Macron rekindles France’s 80-year love affair with nuclear power",
+          "url": "https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power",
+          "source": "France 24",
+          "section": "france",
+          "published": "2026-12-09T16:10:54+00:00",
+          "summary": "Fuelled by the oil shock in 1973, France's romance with nuclear power has survived mass protests and Chernobyl. With eight new reactors announced this week, two on the site of a deadly 1977 protest, President Emmanuel Macron is banking on France remaining…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Boston Fleet preview: Newcomers and expectations ahead of the 2026-27 season",
+          "url": "https://www.stanleycupofchowder.com/womens-hockey/59944/boston-fleet-preview-newcomers-and-expectations-ahead-of-the-2026-27-season",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-09T15:00:00+00:00",
+          "summary": "This post was written by Andrew Mercer, a journalism student at Penn State and a Massachusetts native who will be contributing to Boston Fleet coverage this season. The Boston Fleet opened its fourth Professional Women’s Hockey League (PWHL) season with a 3-1…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "December 10, 1978: The day 19-year-old John McEnroe single-handedly crushed Great Britain in the Davis Cup final",
+          "url": "https://www.tennismajors.com/others-news/davis-cup-news/teenage-mcenroe-crushed-great-britain-davis-cup-final-311746.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-10T09:55:00+00:00",
+          "summary": "On this day, December 10, 1978, John McEnroe clinched the Davis Cup title for the United States. A teenager then, McEnroe dominated Great Britain's team from start to finish",
+          "tags": []
+        },
+        {
+          "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
+          "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2026-12-25T15:36:25+00:00",
+          "summary": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 95,
+  "sources_line": "BBC TENNIS, CISA ADVISORIES, FRANCE 24, KNOWBE4, LE MONDE, OPENAI, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 10,
+      "low": -1,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 12,
+      "low": 11,
+      "conditions": "showers"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-23871",
+      "vendor": "Meta Platforms",
+      "product": "WhatsApp",
+      "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted…",
+      "added": "2026-12-09",
+      "due": "2026-12-23",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+    },
+    {
+      "cve": "CVE-2026-52910",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in…",
+      "added": "2026-12-09",
+      "due": "2026-12-12",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "name": "Microsoft .NET Framework Code Injection Vulnerability",
+      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path…",
+      "added": "2026-12-09",
+      "due": "2026-12-12",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-10",
+      "away": "BOS",
+      "home": "TBL"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Open Angers Loire Trélazé",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Quito Open",
+        "start": "2026-11-30",
+        "end": "2026-12-07",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-12",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-02",
+        "end": "2027-01-11",
+        "major": false
+      },
+      {
+        "name": "Workday Canberra International",
+        "tour": "WTA",
+        "start": "2027-01-02",
+        "end": "2027-01-10",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -21
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "offrez",
+        "en": "giving, give/are giving, (you-plural) offer/are offering"
+      },
+      {
+        "fr": "direct",
+        "en": "direct, straight"
+      },
+      {
+        "fr": "enseigner",
+        "en": "to teach, taught, teaching"
+      }
+    ],
+    "quiz": {
+      "fr": "offrez",
+      "en": "giving, give/are giving, (you-plural) offer/are offering"
+    }
+  },
+  "counts": {
+    "stories": 12,
+    "kev": 3
+  }
+}
