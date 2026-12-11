@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-11",
+  "date_long": "Friday, December 11, 2026",
+  "date_mast": "FRIDAY 11 DECEMBER 2026",
+  "built_at": "2026-12-11T04:17:25.120778+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+          "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+          "source": "BleepingComputer",
+          "section": "email_security",
+          "published": "2026-12-10T23:15:51+00:00",
+          "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks.",
+          "tags": []
+        },
+        {
+          "title": "New Extortion Group Launches SSO Vishing Attacks",
+          "url": "https://blog.knowbe4.com/new-extortion-group-launches-sso-vishing-attacks",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-10T21:00:00+00:00",
+          "summary": "Researchers at ReversingLabs are tracking a new extortion group called “Inception” that’s using voice phishing (vishing) attacks to trick users into handing over single sign-on (SSO) credentials.",
+          "tags": []
+        },
+        {
+          "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+          "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+          "source": "BleepingComputer",
+          "section": "email_security",
+          "published": "2026-12-10T17:28:06+00:00",
+          "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows…",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+          "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-10T23:29:13+00:00",
+          "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 …",
+          "tags": []
+        },
+        {
+          "title": "Quoting Claude Model 4",
+          "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-10T07:35:15+00:00",
+          "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language…",
+          "tags": []
+        },
+        {
+          "title": "Investing in San Francisco",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "source": "OpenAI",
+          "section": "ai",
+          "published": "2026-12-10T15:00:00+00:00",
+          "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Kaliningrad, Putin's obsession, fuels rising tensions between Russia and Europe",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/11/kaliningrad-putin-s-obsession-fuels-rising-tensions-between-russia-and-europe_6800983_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-11T04:00:11+00:00",
+          "summary": "The Kremlin is promoting the idea that Europeans and Ukraine want to annex this militarily strategic exclave, wedged between Poland and Lithuania. This has led to a series of provocations, including a fabricated conversation between Emmanuel Macron and Andy…",
+          "tags": []
+        },
+        {
+          "title": "In Ethiopia, femicide of athlete Firehiwot Gesese is latest in a series of murders of elite female athletes",
+          "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/11/in-ethiopia-femicide-of-athlete-firehiwot-gesese-is-latest-in-a-series-of-murders-of-elite-female-athletes_6800950_124.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-11T03:48:25+00:00",
+          "summary": "The 20-year-old long-distance runner was killed at home by her husband. The tragedy spotlights the vulnerability of women facing domestic violence, while prevention remains a blind spot in public policy.",
+          "tags": []
+        },
+        {
+          "title": "Live: French FM calls on China to help avoid Ukraine war escalation",
+          "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-11T03:57:03+00:00",
+          "summary": "French Foreign Minister Jean-Noël Barrot called on China on Friday in Beijing to help avoid an \"escalation\" in the war in Ukraine. Ukrainian President Volodymyr Zelensky said on Thursday evening that Russia had hit Kiev and Dnipro with 16 ballistic missiles…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Public Skate: Bruins vs. Lightning",
+          "url": "https://www.stanleycupofchowder.com/gameday-open-threads/59966/public-skate-bruins-vs-lightning",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-10T21:30:00+00:00",
+          "summary": "Welcome to another night of Florida-based Bruins hockey, folks! After a true shellacking at the hands of the Florida Panthers on Tuesday night, the B’s will try their luck against a different Florida opponent in Tampa. Per Jim McBride of the Boston Globe, the…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "December 11, 1983: The day clay-court star Wilander won the Australian Open on grass",
+          "url": "https://www.tennismajors.com/australian-open-news/december-11-1983-the-day-mats-wilander-triumphed-on-the-australian-open-grass-311805.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-11T09:22:45+00:00",
+          "summary": "On this day, December 11, 1983, Mats Wilander triumphed on the Australian Open grass to defeating Ivan Lendl in the final. much to everyone's surprise",
+          "tags": []
+        },
+        {
+          "title": "'Sad day for tennis' - GB's Patten on men's doubles cuts",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2026-12-10T16:39:13+00:00",
+          "summary": "Britain's world number one Henry Patten says doubles players will lose their jobs as a result of changes made by the men's tour.",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 96,
+  "sources_line": "BBC TENNIS, BLEEPINGCOMPUTER, FRANCE 24 EUROPE, KNOWBE4, LE MONDE, OPENAI, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 9,
+      "low": -2,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 11,
+      "low": 4,
+      "conditions": "light rain"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-136858",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an…",
+      "added": "2026-12-10",
+      "due": "2026-12-13",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+    },
+    {
+      "cve": "CVE-2026-147577",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS…",
+      "added": "2026-12-10",
+      "due": "2026-12-13",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected…",
+      "added": "2026-12-10",
+      "due": "2026-12-24",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-12",
+      "away": "NJD",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-12",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Open BLS de Limoges",
+        "start": "2026-12-14",
+        "end": "2026-12-21",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-02",
+        "end": "2027-01-11",
+        "major": false
+      },
+      {
+        "name": "Workday Canberra International",
+        "tour": "WTA",
+        "start": "2027-01-02",
+        "end": "2027-01-10",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -22
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "internet",
+        "en": "Internet, the Internet"
+      },
+      {
+        "fr": "inviter",
+        "en": "to invite"
+      },
+      {
+        "fr": "compte",
+        "en": "counting, counts, account"
+      }
+    ],
+    "quiz": {
+      "fr": "internet",
+      "en": "Internet, the Internet"
+    }
+  },
+  "counts": {
+    "stories": 12,
+    "kev": 3
+  }
+}
