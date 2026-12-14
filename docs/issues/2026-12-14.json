@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-14",
+  "date_long": "Monday, December 14, 2026",
+  "date_mast": "MONDAY 14 DECEMBER 2026",
+  "built_at": "2026-12-14T02:24:20.199711+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+          "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-13T06:14:43+00:00",
+          "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber…",
+          "tags": []
+        },
+        {
+          "title": "ClickFix Campaign uses GTA VI as a Lure to Target PC Users",
+          "url": "https://blog.knowbe4.com/clickfix-campaign-uses-gta-vi-as-a-lure-to-target-pc-users",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-11T15:00:03+00:00",
+          "summary": "Threat actors continue to take advantage of the launch of Grand Theft Auto 6, with multiple social engineering campaigns exploiting FOMO to target users who aren’t able to play the game yet, according to researchers at Netcraft.",
+          "tags": []
+        },
+        {
+          "title": "Emperador Ransomware Attack Spills From One Company to Another",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+          "source": "Dark Reading",
+          "section": "email_security",
+          "published": "2026-12-10T16:33:02+00:00",
+          "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-13T23:45:15+00:00",
+          "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper…",
+          "tags": []
+        },
+        {
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-13T22:16:51+00:00",
+          "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and…",
+          "tags": []
+        },
+        {
+          "title": "Ask HN: What are you working on? (December 2026)",
+          "url": "https://news.ycombinator.com/item?id=50880426",
+          "source": "Hacker News",
+          "section": "ai",
+          "published": "2026-12-13T19:58:37+00:00",
+          "summary": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 166 # Comments: 567",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Author who knew six French presidents writes of disappointment with Macron",
+          "url": "https://www.lemonde.fr/en/politics/article/2026/12/14/author-who-knew-six-french-presidents-writes-of-disappointment-with-macron_6802897_5.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-13T23:32:34+00:00",
+          "summary": "Erik Orsenna, a writer and member of the Académie Française, has known the six most recent French presidents with varying degrees of familiarity. In a new book, he says he is bitterly disappointed by current leader Emmanuel Macron, whom he supported in 2017.",
+          "tags": []
+        },
+        {
+          "title": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/14/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom_6802864_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-13T23:03:41+00:00",
+          "summary": "China's Xi Jinping among those arriving in Florida for G20. Breakthroughs unlikely, according to US officials.",
+          "tags": []
+        },
+        {
+          "title": "Silence after the disaster: Looking for clues",
+          "url": "https://www.france24.com/en/tv-shows/spotlight/20261213-silence-after-the-disaster-looking-for-clues",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-13T19:16:49+00:00",
+          "summary": "Details cannot be disclosed. The response of Serbia's interim president when asked whether security services were warned of any threat before the blast at an explosive munitions factory, which has killed 13 people and injured 1,700.",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Public Skate: Bruins vs. Hurricanes",
+          "url": "https://www.stanleycupofchowder.com/gameday-open-threads/59999/public-skate-bruins-vs-hurricanes",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-13T17:00:00+00:00",
+          "summary": "You again?! Welcome back to another afternoon of Boston Bruins hockey, once again against a Metropolitan Division opponent. This time, the B’s will be the road team, making a trip down to Raleigh to face the always-tough Hurricanes. Injuries can only be an…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "December 14, 1988: The day unheralded Carl Uwe Steeb shocked world No 1 Wilander in the Davis Cup final",
+          "url": "https://www.tennismajors.com/others-news/davis-cup-news/december-14-1988-unheralded-steeb-reverses-two-set-deficit-saves-match-point-to-shock-wilander-in-davis-cup-final-312193.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-14T08:00:00+00:00",
+          "summary": "Every day Tennis Majors takes you back in time to look back at an important moment in tennis history. On this day in 1988, West Germany's Carl-Uwe Steeb, who had never beaten a top 10 player, before, came back from two-sets-to-love down to beat world No 1…",
+          "tags": []
+        },
+        {
+          "title": "Raducanu set for Grand Slam return in Australia",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/c3vg2zlj5yzvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2026-12-09T10:36:09+00:00",
+          "summary": "Former British number one Emma Raducanu is named on the entry list for the Australian Open in January.",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 99,
+  "sources_line": "BBC TENNIS, DARK READING, FRANCE 24 EUROPE, HACKER NEWS, KNOWBE4, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 10,
+      "low": -3,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 12,
+      "low": 8,
+      "conditions": "overcast"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary…",
+      "added": "2026-12-11",
+      "due": "2026-12-14",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+    },
+    {
+      "cve": "CVE-2026-136858",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an…",
+      "added": "2026-12-10",
+      "due": "2026-12-13",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+    },
+    {
+      "cve": "CVE-2026-147577",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS…",
+      "added": "2026-12-10",
+      "due": "2026-12-13",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-15",
+      "away": "FLA",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Open BLS de Limoges",
+        "start": "2026-12-13",
+        "end": "2026-12-21",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-02",
+        "end": "2027-01-11",
+        "major": false
+      },
+      {
+        "name": "Workday Canberra International",
+        "tour": "WTA",
+        "start": "2027-01-02",
+        "end": "2027-01-10",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -25
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "le soir",
+        "en": "in the evening, at night"
+      },
+      {
+        "fr": "adoré",
+        "en": "loved"
+      },
+      {
+        "fr": "qu'",
+        "en": "only, that, than"
+      }
+    ],
+    "quiz": {
+      "fr": "le soir",
+      "en": "in the evening, at night"
+    }
+  },
+  "counts": {
+    "stories": 12,
+    "kev": 3
+  }
+}
