@@ -2,7 +2,7 @@
   "date": "2026-12-16",
   "date_long": "Wednesday, December 16, 2026",
   "date_mast": "WEDNESDAY 16 DECEMBER 2026",
-  "built_at": "2026-12-16T04:58:51.789142+00:00",
+  "built_at": "2026-12-16T20:13:16.856179+00:00",
   "masthead": {
     "tagline": "Five things, no scrolling",
     "edition": "Vol. I"
@@ -13,30 +13,30 @@
       "label": "Email Security",
       "stories": [
         {
-          "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-          "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-          "source": "The Hacker News",
+          "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+          "source": "BleepingComputer",
           "section": "email_security",
-          "published": "2026-12-15T16:22:43+00:00",
-          "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four…",
+          "published": "2026-12-16T15:28:51+00:00",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands.",
           "tags": []
         },
         {
-          "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-          "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-          "source": "The Hacker News",
+          "title": "Sextortion Is Targeting Our Kids. Here's What Teens Want Us to Know",
+          "url": "https://blog.knowbe4.com/sextortion-targeting-kids-teens-parents",
+          "source": "KnowBe4",
           "section": "email_security",
-          "published": "2026-12-15T12:40:00+00:00",
-          "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the…",
+          "published": "2026-12-16T14:45:01+00:00",
+          "summary": "I'll be honest: I sometimes feel powerless in the face of the darkness we read about, especially when it targets the most vulnerable. And lately, more and more parents stop me with the same question: \"What do I do about this, and how do I even bring it up…",
           "tags": []
         },
         {
-          "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-          "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-          "source": "Dark Reading",
+          "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+          "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+          "source": "BleepingComputer",
           "section": "email_security",
-          "published": "2026-12-15T22:06:45+00:00",
-          "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+          "published": "2026-12-16T13:01:09+00:00",
+          "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials.",
           "tags": []
         }
       ]
@@ -45,6 +45,15 @@
       "key": "ai",
       "label": "AI / ML Research",
       "stories": [
+        {
+          "title": "datasette 1.0a49",
+          "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-16T05:30:37+00:00",
+          "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The…",
+          "tags": []
+        },
         {
           "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
           "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
@@ -55,21 +64,12 @@
           "tags": []
         },
         {
-          "title": "datasette-agent-sandbox 0.1a0",
-          "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-          "source": "Simon Willison",
+          "title": "Hugging Face Memo Series",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "source": "Hugging Face",
           "section": "ai",
-          "published": "2026-12-15T22:50:58+00:00",
-          "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
-          "tags": []
-        },
-        {
-          "title": "The judgement bubble",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "source": "OpenAI",
-          "section": "ai",
-          "published": "2026-12-15T18:00:00+00:00",
-          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "published": "2026-12-16T12:20:44+00:00",
+          "summary": "",
           "tags": []
         }
       ]
@@ -79,30 +79,30 @@
       "label": "France & Europe",
       "stories": [
         {
-          "title": "Jeffrey Epstein and Caroline Lang's company was investigated by Deutsche Bank for risks of money laundering and sexual exploitation",
-          "url": "https://www.lemonde.fr/en/les-decodeurs/article/2026/12/16/jeffrey-epstein-and-caroline-lang-s-company-was-investigated-by-deutsche-bank-for-risks-of-money-laundering-and-sexual-exploitation_6805042_8.html",
+          "title": "Russia's new recruitment networks for enlisting African soldiers",
+          "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/16/russia-s-new-recruitment-networks-for-enlisting-african-soldiers_6805735_124.html",
           "source": "Le Monde",
           "section": "france",
-          "published": "2026-12-16T04:45:09+00:00",
-          "summary": "As early as 2019, Deutsche Bank raised questions about several transfers sent to artists by Prytanee, the company owned by Caroline Lang and Jeffrey Epstein. According to a confidential document obtained by Le Monde, the bank was particularly concerned that…",
+          "published": "2026-12-16T19:55:10+00:00",
+          "summary": "Recruiters are now seeking fighters beyond Kenya, Ghana and South Africa, where authorities have largely cut off recruitment channels. Since 2022, the Russian army has enlisted 5,500 Africans lured by deceptive job offers.",
           "tags": []
         },
         {
-          "title": "G20: Trump on Ukraine, AI 'guardrails' and corruption accusations",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/16/g20-trump-on-ukraine-ai-guardrails-and-corruption-accusations_6804976_4.html",
+          "title": "German lawmakers in AfD-ruled state vote to axe public broadcaster deal",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/16/german-lawmakers-in-afd-ruled-state-vote-to-axe-public-broadcaster-deal_6805702_4.html",
           "source": "Le Monde",
           "section": "france",
-          "published": "2026-12-16T04:10:29+00:00",
-          "summary": "Trump defends his relationship with Putin and accuses Zelensky of not wanting to 'make a deal' to end war, while agreeing 'to cooperate' with China in the semiconductors sector.",
+          "published": "2026-12-16T18:47:35+00:00",
+          "summary": "The vote to axe a deal with broadcaster MDR is the first key piece of legislation passed in the parliament of eastern Saxony-Anhalt since Alternative for Germany took power.",
           "tags": []
         },
         {
-          "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
-          "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+          "title": "How to fight a hybrid war? What's the answer to Russian disinformation and sabotage?",
+          "url": "https://www.france24.com/en/tv-shows/the-debate/20261216-how-to-fight-a-hybrid-war-what-s-the-answer-to-russian-disinformation-and-sabotage",
           "source": "France 24 Europe",
           "section": "france",
-          "published": "2026-12-15T23:02:39+00:00",
-          "summary": "Russian ​forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. On the sidelines of the G20 summit in Florida, US President Donald Trump encouraged Ukraine's leader, Volodymyr Zelensky, to step…",
+          "published": "2026-12-16T19:28:22+00:00",
+          "summary": "Hybrid warfare's all over our news cycle and we could fill hours with the latest illustrations. But how do you counter it? Since 2022, Europeans have given up on the hope that if they buy enough natural gas, Vladimir Putin will stop trying to reconquer former…",
           "tags": []
         }
       ]
@@ -112,12 +112,12 @@
       "label": "NHL",
       "stories": [
         {
-          "title": "Public Skate: Bruins vs. Panthers",
-          "url": "https://www.stanleycupofchowder.com/gameday-open-threads/60023/public-skate-bruins-vs-panthers",
+          "title": "Recap: Bruins fight back in the third, Peterka wins it in OT",
+          "url": "https://www.stanleycupofchowder.com/26-27-game-coverage/60027/recap-bruins-fight-back-in-the-third-peterka-wins-it-in-ot",
           "source": "Stanley Cup of Chowder",
           "section": "nhl",
-          "published": "2026-12-15T22:00:00+00:00",
-          "summary": "Welcome to another night of Bruins hockey, folks! We don’t need to sugarcoat it: it wasn’t the best weekend of hockey for the ol’ black and gold. Back-to-back regulation losses in fairly convincing fashion won’t have you at your most confident tonight, but…",
+          "published": "2026-12-16T13:00:00+00:00",
+          "summary": "While it will ultimately still count for the standard two points in the standings, it was a win that feels just a little bit bigger for the Bruins. JJ Peterka scored the game-winning goal with three seconds left in overtime to send the Bruins to a 4-3 win…",
           "tags": []
         }
       ]
@@ -136,66 +136,66 @@
           "tags": []
         },
         {
-          "title": "Cruz Hewitt handed Australian Open wildcard for ‘dream’ grand slam debut",
-          "url": "https://www.theguardian.com/sport/2026/dec/15/cruz-hewitt-australian-open-tennis-wildcard-grand-slam-debut",
-          "source": "Guardian Tennis",
+          "title": "Former tennis chief banned for 18 years for match-fixing",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
           "section": "tennis",
-          "published": "2026-12-14T21:45:26+00:00",
-          "summary": "Son of Lleyton earns first ticket to main draw at Melbourne Park Former world No 19 Alexei Popyrin and Storm Hunter granted spots Son of a gun Cruz Hewitt will make his hotly-anticipated Australian Open main draw debut in 2027 after being awarded a prized…",
+          "published": "2026-12-16T06:02:35+00:00",
+          "summary": "A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament schedules.",
           "tags": []
         }
       ]
     }
   },
   "edition_no": 101,
-  "sources_line": "DARK READING, FRANCE 24 EUROPE, GUARDIAN TENNIS, LE MONDE, OPENAI, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "sources_line": "BBC TENNIS, BLEEPINGCOMPUTER, FRANCE 24 EUROPE, HUGGING FACE, KNOWBE4, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS",
   "weather": [
     {
       "code": "BOS",
-      "high": 18,
-      "low": 15,
-      "conditions": "rain"
+      "high": 15,
+      "low": 0,
+      "conditions": "light snow"
     },
     {
       "code": "PAR",
-      "high": 10,
+      "high": 11,
       "low": 7,
       "conditions": "overcast"
     }
   ],
   "kev": [
     {
-      "cve": "CVE-2026-142119",
-      "vendor": "ONLYOFFICE",
-      "product": "Workspace",
-      "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data…",
-      "added": "2026-12-15",
-      "due": "2026-12-18",
+      "cve": "CVE-2022-32793",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+      "added": "2026-12-16",
+      "due": "2026-12-19",
       "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
     },
     {
-      "cve": "CVE-2026-123903",
-      "vendor": "Broadcom",
-      "product": "VMware vCenter Server",
-      "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass…",
-      "added": "2026-12-15",
-      "due": "2026-12-18",
+      "cve": "CVE-2022-26771",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as…",
+      "added": "2026-12-16",
+      "due": "2026-12-19",
       "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
     },
     {
-      "cve": "CVE-2026-140097",
-      "vendor": "Vite",
-      "product": "Vite",
-      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary…",
-      "added": "2026-12-11",
-      "due": "2026-12-14",
+      "cve": "CVE-2024-3157",
+      "vendor": "Google",
+      "product": "Chromium",
+      "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+      "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI…",
+      "added": "2026-12-16",
+      "due": "2026-12-30",
       "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
     }
   ],
   "nhl": {
