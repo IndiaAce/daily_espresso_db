@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-16",
+  "date_long": "Wednesday, December 16, 2026",
+  "date_mast": "WEDNESDAY 16 DECEMBER 2026",
+  "built_at": "2026-12-16T04:58:51.789142+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+          "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-15T16:22:43+00:00",
+          "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four…",
+          "tags": []
+        },
+        {
+          "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+          "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-15T12:40:00+00:00",
+          "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the…",
+          "tags": []
+        },
+        {
+          "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+          "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+          "source": "Dark Reading",
+          "section": "email_security",
+          "published": "2026-12-15T22:06:45+00:00",
+          "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+          "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-15T23:54:07+00:00",
+          "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for…",
+          "tags": []
+        },
+        {
+          "title": "datasette-agent-sandbox 0.1a0",
+          "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-15T22:50:58+00:00",
+          "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+          "tags": []
+        },
+        {
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "source": "OpenAI",
+          "section": "ai",
+          "published": "2026-12-15T18:00:00+00:00",
+          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Jeffrey Epstein and Caroline Lang's company was investigated by Deutsche Bank for risks of money laundering and sexual exploitation",
+          "url": "https://www.lemonde.fr/en/les-decodeurs/article/2026/12/16/jeffrey-epstein-and-caroline-lang-s-company-was-investigated-by-deutsche-bank-for-risks-of-money-laundering-and-sexual-exploitation_6805042_8.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-16T04:45:09+00:00",
+          "summary": "As early as 2019, Deutsche Bank raised questions about several transfers sent to artists by Prytanee, the company owned by Caroline Lang and Jeffrey Epstein. According to a confidential document obtained by Le Monde, the bank was particularly concerned that…",
+          "tags": []
+        },
+        {
+          "title": "G20: Trump on Ukraine, AI 'guardrails' and corruption accusations",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/16/g20-trump-on-ukraine-ai-guardrails-and-corruption-accusations_6804976_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-16T04:10:29+00:00",
+          "summary": "Trump defends his relationship with Putin and accuses Zelensky of not wanting to 'make a deal' to end war, while agreeing 'to cooperate' with China in the semiconductors sector.",
+          "tags": []
+        },
+        {
+          "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
+          "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-15T23:02:39+00:00",
+          "summary": "Russian ​forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. On the sidelines of the G20 summit in Florida, US President Donald Trump encouraged Ukraine's leader, Volodymyr Zelensky, to step…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Public Skate: Bruins vs. Panthers",
+          "url": "https://www.stanleycupofchowder.com/gameday-open-threads/60023/public-skate-bruins-vs-panthers",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-15T22:00:00+00:00",
+          "summary": "Welcome to another night of Bruins hockey, folks! We don’t need to sugarcoat it: it wasn’t the best weekend of hockey for the ol’ black and gold. Back-to-back regulation losses in fairly convincing fashion won’t have you at your most confident tonight, but…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "December 16, 1984: The day Sweden upended John McEnroe and Jimmy Connors on the way to Davis Cup glory",
+          "url": "https://www.tennismajors.com/others-news/davis-cup-news/december-16-1984-the-day-sweden-upset-the-mighty-usa-to-win-the-davis-cup-312562.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-16T14:28:00+00:00",
+          "summary": "Every day, Tennis Majors looks back at the biggest moments in tennis history. On December 16, 1984, Sweden upended John McEnroe and Jimmy Connors on their way to Davis Cup glory",
+          "tags": []
+        },
+        {
+          "title": "Cruz Hewitt handed Australian Open wildcard for ‘dream’ grand slam debut",
+          "url": "https://www.theguardian.com/sport/2026/dec/15/cruz-hewitt-australian-open-tennis-wildcard-grand-slam-debut",
+          "source": "Guardian Tennis",
+          "section": "tennis",
+          "published": "2026-12-14T21:45:26+00:00",
+          "summary": "Son of Lleyton earns first ticket to main draw at Melbourne Park Former world No 19 Alexei Popyrin and Storm Hunter granted spots Son of a gun Cruz Hewitt will make his hotly-anticipated Australian Open main draw debut in 2027 after being awarded a prized…",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 101,
+  "sources_line": "DARK READING, FRANCE 24 EUROPE, GUARDIAN TENNIS, LE MONDE, OPENAI, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 18,
+      "low": 15,
+      "conditions": "rain"
+    },
+    {
+      "code": "PAR",
+      "high": 10,
+      "low": 7,
+      "conditions": "overcast"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-142119",
+      "vendor": "ONLYOFFICE",
+      "product": "Workspace",
+      "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data…",
+      "added": "2026-12-15",
+      "due": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+    },
+    {
+      "cve": "CVE-2026-123903",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter Server",
+      "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass…",
+      "added": "2026-12-15",
+      "due": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+    },
+    {
+      "cve": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary…",
+      "added": "2026-12-11",
+      "due": "2026-12-14",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-17",
+      "away": "STL",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Open BLS de Limoges",
+        "start": "2026-12-13",
+        "end": "2026-12-21",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-03",
+        "end": "2027-01-11",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-04",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -27
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "en panne",
+        "en": "broken down, broken"
+      },
+      {
+        "fr": "achètes",
+        "en": "buy, buying, are buying"
+      },
+      {
+        "fr": "ne",
+        "en": "not"
+      }
+    ],
+    "quiz": {
+      "fr": "en panne",
+      "en": "broken down, broken"
+    }
+  },
+  "counts": {
+    "stories": 12,
+    "kev": 3
+  }
+}
