@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-17",
+  "date_long": "Thursday, December 17, 2026",
+  "date_mast": "THURSDAY 17 DECEMBER 2026",
+  "built_at": "2026-12-17T17:09:44.018362+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-17T08:36:28+00:00",
+          "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company…",
+          "tags": []
+        },
+        {
+          "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+          "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-17T08:30:11+00:00",
+          "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms…",
+          "tags": []
+        },
+        {
+          "title": "Phish Hard #1: The Door Held",
+          "url": "https://blog.knowbe4.com/phish-hard-door-held-collaboration-security",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-17T13:00:00+00:00",
+          "summary": "In Aliens , the Marines do exactly what any sensible security team would do. They weld the doors shut, drag the furniture across the entrance, and settle in behind a barricade that would earn a nod from any auditor. It's textbook perimeter defense, and it…",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Datasette Enrichments (Datasette Advent Day 16)",
+          "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-16T23:54:15+00:00",
+          "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent…",
+          "tags": []
+        },
+        {
+          "title": "xkcd 3338: Internet Friends",
+          "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-16T22:17:40+00:00",
+          "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+          "tags": []
+        },
+        {
+          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+          "source": "Google AI",
+          "section": "ai",
+          "published": "2026-12-17T17:00:00+00:00",
+          "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "'Avengers: Doomsday': Superhero traffic jam in the Marvel universe",
+          "url": "https://www.lemonde.fr/en/culture/article/2026/12/17/avengers-doomsday-superhero-traffic-jam-in-the-marvel-universe_6806428_30.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-17T16:30:38+00:00",
+          "summary": "The fifth installment in the saga brings together characters from other films to help defeat the scheme of a megalomaniac sorcerer-doctor.",
+          "tags": []
+        },
+        {
+          "title": "One graph to understand Marine Le Pen's judicial timeline and what it means for her campaign",
+          "url": "https://www.lemonde.fr/en/les-decodeurs/article/2026/12/17/one-graph-to-understand-marine-le-pen-s-judicial-timeline-and-what-it-means-for-her-campaign_6806362_8.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-17T15:24:09+00:00",
+          "summary": "Marine Le Pen's appeal to the highest court in criminal matters will be examined on March 4, just over a month before the first round of the presidential election.",
+          "tags": []
+        },
+        {
+          "title": "EU fines TikTok record €1.9 billion over 'harmful' addictive design",
+          "url": "https://www.france24.com/en/europe/20261217-eu-fines-tiktok-record-1-9-billion-euros-over-harmful-addictive-design",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-17T11:19:33+00:00",
+          "summary": "The European Union on Thursday fined TikTok €1.91 billion for its \"addictive\" design and ordered the social media platform to disable \"harmful\" features such as endless scrolling. The fine is the largest ever imposed under the EU's Digital Services Act (DSA)…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Preview: Bruins look to build momentum against St. Louis",
+          "url": "https://www.stanleycupofchowder.com/26-27-game-coverage/60038/preview-bruins-look-to-build-momentum-against-st-louis",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-17T12:00:00+00:00",
+          "summary": "Just the facts Know your enemy Game notes See ya tonight!",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "December 17, 1984: The day McEnroe and Fleming were defeated for the first time in the Davis Cup",
+          "url": "https://www.tennismajors.com/others-news/davis-cup-news/december-17-1984-a-first-ever-davis-cup-defeat-for-john-mcenroe-and-peter-fleming-521647.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-17T14:15:04+00:00",
+          "summary": "Every day Tennis Majors takes you back in time to celebrate a great moment in tennis history. Today, we go back to 1984 to witness how, for the first time, John McEnroe and Peter Fleming lost a Davis Cup rubber, a defeat that gave the title to Sweden",
+          "tags": []
+        },
+        {
+          "title": "My son’s tennis recruitment showed me why US college sports need a cap on international players | Tim Joyce",
+          "url": "https://www.theguardian.com/sport/2026/dec/17/college-sports-international-athletes-roster-cap-tennis",
+          "source": "Guardian Tennis",
+          "section": "tennis",
+          "published": "2026-12-17T09:00:08+00:00",
+          "summary": "As the parent of a highly rated college tennis recruit, I’ve seen firsthand how broken the system is. Now Congress is finally doing something about it Late Tuesday night the US House of Representatives passed its version of the Protect College Sports Act…",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 102,
+  "sources_line": "FRANCE 24 EUROPE, GOOGLE AI, GUARDIAN TENNIS, KNOWBE4, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 4,
+      "low": 0,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 11,
+      "low": 9,
+      "conditions": "light rain"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2022-32793",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+      "added": "2026-12-16",
+      "due": "2026-12-19",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+    },
+    {
+      "cve": "CVE-2022-26771",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as…",
+      "added": "2026-12-16",
+      "due": "2026-12-19",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+    },
+    {
+      "cve": "CVE-2024-3157",
+      "vendor": "Google",
+      "product": "Chromium",
+      "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+      "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI…",
+      "added": "2026-12-16",
+      "due": "2026-12-30",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-17",
+      "away": "STL",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Open BLS de Limoges",
+        "start": "2026-12-13",
+        "end": "2026-12-21",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-03",
+        "end": "2027-01-11",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-04",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -28
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "escalier",
+        "en": "stairs"
+      },
+      {
+        "fr": "froide",
+        "en": "cold, cool"
+      },
+      {
+        "fr": "apprendre",
+        "en": "to learn"
+      }
+    ],
+    "quiz": {
+      "fr": "escalier",
+      "en": "stairs"
+    }
+  },
+  "counts": {
+    "stories": 12,
+    "kev": 3
+  }
+}
