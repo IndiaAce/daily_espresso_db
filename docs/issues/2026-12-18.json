@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-18",
+  "date_long": "Friday, December 18, 2026",
+  "date_mast": "FRIDAY 18 DECEMBER 2026",
+  "built_at": "2026-12-18T16:40:28.732253+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+          "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-18T11:25:19+00:00",
+          "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard…",
+          "tags": []
+        },
+        {
+          "title": "The 1% of Email Threats That Get Through and Why It Matters",
+          "url": "https://blog.knowbe4.com/email-security-1-percent-gets-through",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-18T14:00:02+00:00",
+          "summary": "Nearly every email security vendor leads with the share of threats it stops. That number is real, but on its own it says nothing about your company nor gives you context.",
+          "tags": []
+        },
+        {
+          "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-18T08:56:08+00:00",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of…",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Quoting Hang Xu",
+          "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-18T08:03:51+00:00",
+          "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make…",
+          "tags": []
+        },
+        {
+          "title": "llm-openai-via-codex 0.1a1",
+          "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-18T07:10:13+00:00",
+          "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+          "tags": []
+        },
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "source": "OpenAI",
+          "section": "ai",
+          "published": "2026-12-18T08:00:00+00:00",
+          "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Cannes mayor riles Rachel Carson's publishers by naming tunnel drill after her",
+          "url": "https://www.lemonde.fr/en/environment/article/2026/12/18/cannes-mayor-riles-rachel-carson-s-publishers-by-naming-tunnel-drill-after-her_6807517_114.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-18T16:12:23+00:00",
+          "summary": "David Lisnard baptized the drill 'Rachel' in 'tribute' to the author of 'Silent Spring.' Her publisher in France criticized a decision that 'tramples on the name of the woman whose work launched the environmental movement by countering the lies of industrial…",
+          "tags": []
+        },
+        {
+          "title": "Norway aims to ban under-16s from social media starting next year",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/18/norway-aims-to-introduce-16-year-age-limit-for-social-media-next-year_6807484_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-18T16:03:48+00:00",
+          "summary": "The Scandinavian country also plans to ban certain gaming platforms and messaging services deemed 'harmful' to children under 16.",
+          "tags": []
+        },
+        {
+          "title": "'We need a shield for our operations in the EU': International Criminal Court judge Guillou",
+          "url": "https://www.france24.com/en/tv-shows/talking-europe/20261218-we-need-a-shield-for-our-operations-in-the-eu-international-criminal-court-judge-guillou",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-18T14:54:18+00:00",
+          "summary": "This year's Sakharov Prize, the EU's top human rights accolade, was awarded to the International Criminal Court and its officials. With their decision to honour the court, members of the European Parliament sent a clear message to the Trump administration…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Morning Skate: Blue",
+          "url": "https://www.stanleycupofchowder.com/morning-skate-open-threads/60055/morning-skate-blue",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-18T12:00:00+00:00",
+          "summary": "Well, that was ugly! Fresh off of what could have been a galvanizing (who suggested something so silly?!?) over Florida, the Bruins had another opportunity to trend things in the right direction against the Blues. Instead, they were down 3-0 nine minutes into…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "December 18, 1982: The day Chris Evert double-bagelled Tracy Austin",
+          "url": "https://www.tennismajors.com/wta-tour-news/december-18-1982-the-day-chris-evert-double-bagelled-tracy-austin-521900.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-18T08:00:00+00:00",
+          "summary": "Every day Tennis Majors looks back at the biggest moments in tennis history. Today, we go back to 1982 to witness how Chris Evert gave Tracy Austin the first double bagel of her career in the semi-finals of the East Rutherford tournament, in New Jersey",
+          "tags": []
+        },
+        {
+          "title": "Wimbledon champion Marketa Vondrousova barred from Australian Open as a fan",
+          "url": "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027",
+          "source": "Guardian Tennis",
+          "section": "tennis",
+          "published": "2026-12-17T23:15:41+00:00",
+          "summary": "Czech is banned from tennis for refusing a doping test Her partner, Andrew Paulson, will compete in doubles Former Wimbledon champion Marketa Vondrousova has slammed the tennis doping watchdog for banning her from attending next year’s Australian Open as a…",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 103,
+  "sources_line": "FRANCE 24 EUROPE, GUARDIAN TENNIS, KNOWBE4, LE MONDE, OPENAI, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 5,
+      "low": -3,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 11,
+      "low": 9,
+      "conditions": "overcast"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands…",
+      "added": "2026-12-17",
+      "due": "2026-12-20",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    },
+    {
+      "cve": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit…",
+      "added": "2026-12-17",
+      "due": "2026-12-20",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The…",
+      "added": "2026-12-17",
+      "due": "2026-12-20",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-19",
+      "away": "BOS",
+      "home": "NJD"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Open BLS de Limoges",
+        "start": "2026-12-13",
+        "end": "2026-12-21",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-03",
+        "end": "2027-01-11",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-04",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -29
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "décembre",
+        "en": "December"
+      },
+      {
+        "fr": "pas de viande",
+        "en": "no meat"
+      },
+      {
+        "fr": "sais",
+        "en": "know, can, know how"
+      }
+    ],
+    "quiz": {
+      "fr": "décembre",
+      "en": "December"
+    }
+  },
+  "counts": {
+    "stories": 12,
+    "kev": 3
+  }
+}
