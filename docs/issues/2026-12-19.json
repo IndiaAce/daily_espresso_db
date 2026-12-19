@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-19",
+  "date_long": "Saturday, December 19, 2026",
+  "date_mast": "SATURDAY 19 DECEMBER 2026",
+  "built_at": "2026-12-19T15:46:56.895020+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "Side-channel attack could leak 1Password vault data to any site",
+          "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+          "source": "BleepingComputer",
+          "section": "email_security",
+          "published": "2026-12-18T19:54:51+00:00",
+          "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked.",
+          "tags": []
+        },
+        {
+          "title": "TOAD Attacks: How Callback Phishing Weaponizes The Phone Number",
+          "url": "https://blog.knowbe4.com/toad-attacks-callback-phishing-phone-number",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-18T13:00:02+00:00",
+          "summary": "Lead Analysts: Gavin Thomson, James Dyer",
+          "tags": []
+        },
+        {
+          "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+          "source": "BleepingComputer",
+          "section": "email_security",
+          "published": "2026-12-18T11:24:48+00:00",
+          "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+          "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-18T21:31:00+00:00",
+          "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table…",
+          "tags": []
+        },
+        {
+          "title": "datasette-import-from-url 0.1a1",
+          "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-18T19:58:31+00:00",
+          "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+          "tags": []
+        },
+        {
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "Hacker News",
+          "section": "ai",
+          "published": "2026-12-19T14:06:24+00:00",
+          "summary": "",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "'Allergy to other people's aesthetic tastes is spreading, infecting politicians and activists alike'",
+          "url": "https://www.lemonde.fr/en/opinion/article/2026/12/19/allergy-to-other-people-s-aesthetic-tastes-is-spreading-infecting-politicians-and-activists-alike_6808309_23.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-19T15:00:04+00:00",
+          "summary": "Artists, exhibitions and associations have come under fire from elected officials across the political spectrum, officially for budgetary reasons. But political leaders have asserted their own aesthetic tastes and cut funding for works that do not align with…",
+          "tags": []
+        },
+        {
+          "title": "Inside the French gendarmerie's training center for elite dogs",
+          "url": "https://www.lemonde.fr/en/m-le-mag/article/2026/12/19/inside-the-french-gendarmerie-s-training-center-for-elite-dogs_6808276_117.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-19T14:30:16+00:00",
+          "summary": "At the French gendarmerie's National Canine Training Center in southwestern France, hundreds of dogs train for a range of missions. Once used primarily to track down missing people and suspects, they now sniff out drugs, explosives, banknotes, and, more…",
+          "tags": []
+        },
+        {
+          "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+          "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-19T13:42:54+00:00",
+          "summary": "European Council president Antonio Costa on Saturday condemned drone attacks against three merchant ships in the Black Sea off the coast of Romania as \"reckless\" moves that \"pose a serious threat to maritime security\". Russia was “⁠without a doubt⁠” behind…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Bruins vs. Devils PREVIEW: One hell of a test",
+          "url": "https://www.stanleycupofchowder.com/26-27-game-coverage/60044/bruins-vs-devils-preview-one-hell-of-a-test",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-19T12:00:00+00:00",
+          "summary": "Just the Facts Know Your Enemy Game Preview Do you need to know what makes the Devils the Devils this year? Alright, here’s some stats for ya. 4th in the league in CF/60, 3rd in FF/60, 4th in xGF/60. They shoot a lot, they get good shots a lot, and with a…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "Kyrgios misses out as Dellavedova, Schoolkate, Inglis and Micic get Australian Open 2027 wildcards",
+          "url": "https://www.tennismajors.com/atp/kyrgios-misses-out-as-dellavedova-schoolkate-inglis-and-micic-get-australian-open-2027-wildcards-868420.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-19T13:01:29+00:00",
+          "summary": "Tennis Australia says Kyrgios did not apply for a singles wildcard. Record-setting Challenger ironman Dellavedova, Schoolkate, Inglis and Micic take the places, lifting the Australian contingent at Melbourne Park to 19 when the main draws start on Sunday 17…",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 104,
+  "sources_line": "BLEEPINGCOMPUTER, FRANCE 24 EUROPE, HACKER NEWS, KNOWBE4, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 4,
+      "low": -1,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 12,
+      "low": 8,
+      "conditions": "showers"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup Improper Authorization Vulnerability",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "added": "2026-12-18",
+      "due": "2027-01-01",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+    },
+    {
+      "cve": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup OS Command Injection Vulnerability",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "added": "2026-12-18",
+      "due": "2027-01-01",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+    },
+    {
+      "cve": "CVE-2026-146888",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of…",
+      "added": "2026-12-18",
+      "due": "2026-12-21",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-19",
+      "away": "BOS",
+      "home": "NJD"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Open BLS de Limoges",
+        "start": "2026-12-13",
+        "end": "2026-12-21",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-03",
+        "end": "2027-01-11",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-04",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -30
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "gomme",
+        "en": "eraser"
+      },
+      {
+        "fr": "faisait",
+        "en": "made, used to do, used to make"
+      },
+      {
+        "fr": "euro",
+        "en": "euro, euros"
+      }
+    ],
+    "quiz": {
+      "fr": "gomme",
+      "en": "eraser"
+    }
+  },
+  "counts": {
+    "stories": 11,
+    "kev": 3
+  }
+}
