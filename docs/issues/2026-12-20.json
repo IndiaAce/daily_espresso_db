@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-20",
+  "date_long": "Sunday, December 20, 2026",
+  "date_mast": "SUNDAY 20 DECEMBER 2026",
+  "built_at": "2026-12-20T16:01:37.990989+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+          "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-17T18:55:47+00:00",
+          "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of…",
+          "tags": []
+        },
+        {
+          "title": "Warning: Phishing Lures Are Posing as Customer Complaints",
+          "url": "https://blog.knowbe4.com/warning-phishing-lures-are-posing-as-customer-complaints",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-17T16:00:00+00:00",
+          "summary": "A phishing campaign is using phony customer complaints to trick employees into downloading malware, according to researchers at Fortinet. The emails claim that the customer received a defective product, and purportedly contain a receipt in a PDF and a video…",
+          "tags": []
+        },
+        {
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "source": "CISA Advisories",
+          "section": "email_security",
+          "published": "2026-12-17T12:00:00+00:00",
+          "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email…",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-19T23:56:01+00:00",
+          "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed…",
+          "tags": []
+        },
+        {
+          "title": "Quoting Maciej Cegłowski",
+          "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-19T21:53:24+00:00",
+          "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative…",
+          "tags": []
+        },
+        {
+          "title": "Block Anthropic traffic from your websites",
+          "url": "https://github.com/LEXUGE/robotic",
+          "source": "Hacker News",
+          "section": "ai",
+          "published": "2026-12-20T12:37:23+00:00",
+          "summary": "",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
+          "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+          "source": "France 24",
+          "section": "france",
+          "published": "2026-12-20T13:32:18+00:00",
+          "summary": "Two teenagers were placed under formal investigation on suspicion of planning an attack against several targets, Interior Minister Laurent Nuñez confirmed to France Inter on Sunday. The youths were arrested on November 18 after an alleged plot targeting…",
+          "tags": []
+        },
+        {
+          "title": "Why the voice of young people is too often dismissed in France",
+          "url": "https://www.lemonde.fr/en/opinion/article/2026/12/20/why-the-voice-of-young-people-is-too-often-dismissed-in-france_6808969_23.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-20T15:00:11+00:00",
+          "summary": "The United Nations Convention on the Rights of the Child establishes the participation of minors in decisions that affect them as a fundamental right. However, France has remained a country where age hierarchy leads to minimizing, or even devaluing, the…",
+          "tags": []
+        },
+        {
+          "title": "Over 120 migrants from Myanmar and Bangladesh found on Thai island",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/20/over-120-migrants-from-myanmar-and-bangladesh-found-on-thai-island_6808936_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-20T14:32:59+00:00",
+          "summary": "Police in Thailand said Sunday the migrants, who include ethnic Rohingya, were found on an inhabited island over several days, following alerts by two Bangladeshi men who said they escaped from a camp run by traffickers on a neighboring island.",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Preview: Bruins and Flyers face off at TD Garden",
+          "url": "https://www.stanleycupofchowder.com/26-27-game-coverage/60060/preview-bruins-and-flyers-face-off-at-td-garden",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-20T12:00:00+00:00",
+          "summary": "Just the facts Know your enemy Game notes See ya this afternoon!",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "December 20, 1994: Lendl bids sad farewell to tennis",
+          "url": "https://www.tennismajors.com/atp/december-20-1994-lendl-bids-sombre-farewell-to-tennis-313213.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-20T10:58:43+00:00",
+          "summary": "Ivan Lendl was 34 years old when a severe back injury forced him to retire from the sport that he still very much loved. On this day in 1994, the great Czech called it quits for good",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 105,
+  "sources_line": "CISA ADVISORIES, FRANCE 24, HACKER NEWS, KNOWBE4, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 2,
+      "low": -2,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 10,
+      "low": 8,
+      "conditions": "showers"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup Improper Authorization Vulnerability",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "added": "2026-12-18",
+      "due": "2027-01-01",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+    },
+    {
+      "cve": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup OS Command Injection Vulnerability",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "added": "2026-12-18",
+      "due": "2027-01-01",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+    },
+    {
+      "cve": "CVE-2026-146888",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of…",
+      "added": "2026-12-18",
+      "due": "2026-12-21",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-20",
+      "away": "PHI",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Open BLS de Limoges",
+        "start": "2026-12-13",
+        "end": "2026-12-21",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-03",
+        "end": "2027-01-11",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-04",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -31
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "s'est",
+        "en": "has, himself, herself"
+      },
+      {
+        "fr": "invité",
+        "en": "invite, invited, guest"
+      },
+      {
+        "fr": "dent",
+        "en": "tooth"
+      }
+    ],
+    "quiz": {
+      "fr": "s'est",
+      "en": "has, himself, herself"
+    }
+  },
+  "counts": {
+    "stories": 11,
+    "kev": 3
+  }
+}
