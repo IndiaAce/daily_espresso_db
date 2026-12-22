@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-22",
+  "date_long": "Tuesday, December 22, 2026",
+  "date_mast": "TUESDAY 22 DECEMBER 2026",
+  "built_at": "2026-12-22T17:54:49.155677+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+          "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-22T14:53:38+00:00",
+          "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity…",
+          "tags": []
+        },
+        {
+          "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+          "source": "BleepingComputer",
+          "section": "email_security",
+          "published": "2026-12-22T16:32:08+00:00",
+          "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions.",
+          "tags": []
+        },
+        {
+          "title": "CyberheistNews Vol 16 #50 Cyber Attacks Are Suddenly Everywhere And CEOs Freak Out",
+          "url": "https://blog.knowbe4.com/cyberheistnews-vol-16-50-cyber-attacks-are-suddenly-everywhere-and-ceos-freak-out",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-22T15:30:07+00:00",
+          "summary": "",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Quoting Artificial Analysis",
+          "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-21T23:59:32+00:00",
+          "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3…",
+          "tags": []
+        },
+        {
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-21T23:47:39+00:00",
+          "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x…",
+          "tags": []
+        },
+        {
+          "title": "Opening an OpenAI Office in Canada",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "source": "OpenAI",
+          "section": "ai",
+          "published": "2026-12-22T00:00:00+00:00",
+          "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "France reopens its consulate in Benghazi, seeking to regain influence in eastern Libya",
+          "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/22/france-reopens-its-consulate-in-benghazi-seeking-to-regain-influence-in-eastern-libya_6810758_124.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-22T17:25:03+00:00",
+          "summary": "Paris is initiating a renewed rapprochement with the camp of Marshal Khalifa Haftar, after a period of close diplomatic relations from 2014 to 2019, in the context of the fight against jihadist groups. That relationship broke down after a surprise offensive…",
+          "tags": []
+        },
+        {
+          "title": "Maradona's doctors given prison terms of up to 10 years over his death",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/22/maradona-s-doctors-given-prison-terms-of-up-to-10-years-over-his-death_6810757_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-22T16:20:29+00:00",
+          "summary": "The former footballer died in November 2020 from a heart attack and pulmonary edema while convalescing at home following minor brain surgery.",
+          "tags": []
+        },
+        {
+          "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
+          "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-22T15:48:05+00:00",
+          "summary": "On December 13, a Russian drone attack destroyed three historic vessels at a maritime museum on Khortytsia Island in southeastern Ukraine. As the country’s cultural institutions race to move their collections to safety, a conservation official denounced…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Preview: Bruins visit Islanders for the first of two Christmas clashes",
+          "url": "https://www.stanleycupofchowder.com/26-27-game-coverage/60078/preview-bruins-visit-islanders-for-the-first-of-two-christmas-clashes",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-22T12:00:00+00:00",
+          "summary": "Just the facts Know your enemy Game notes See ya tonight!",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "Trotman succeeds Smith as GB's Davis Cup captain",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/c6lyy7zwykpvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2026-12-22T14:00:39+00:00",
+          "summary": "James Trotman succeeds the long-serving Leon Smith as Great Britain's Davis Cup captain.",
+          "tags": []
+        },
+        {
+          "title": "US college tennis: Congress votes to cap international players at 20% of each team from 2029",
+          "url": "https://www.tennismajors.com/others-news/us-college-tennis-congress-20-percent-cap-international-players-2029-868459.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-22T08:51:51+00:00",
+          "summary": "Passed by the House and then the Senate, the bill now awaits Donald Trump's signature. It would hit a pathway taken by at least 27 current members of the ATP and WTA top 100s, 18 of them from outside the United States.",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 107,
+  "sources_line": "BBC TENNIS, BLEEPINGCOMPUTER, FRANCE 24 EUROPE, KNOWBE4, LE MONDE, OPENAI, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 6,
+      "low": -2,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 10,
+      "low": 6,
+      "conditions": "rain"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and…",
+      "added": "2026-12-22",
+      "due": "2026-12-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "added": "2026-12-22",
+      "due": "2026-12-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    },
+    {
+      "cve": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup Improper Authorization Vulnerability",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
+      "added": "2026-12-18",
+      "due": "2027-01-01",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-22",
+      "away": "BOS",
+      "home": "NYI"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Open BLS de Limoges",
+        "start": "2026-12-13",
+        "end": "2026-12-21",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-03",
+        "end": "2027-01-11",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-04",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -33
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "orange",
+        "en": "orange"
+      },
+      {
+        "fr": "court",
+        "en": "run, jogs, is running"
+      },
+      {
+        "fr": "ne nous perdons",
+        "en": "let us not lose, we do not lose, we are not losing"
+      }
+    ],
+    "quiz": {
+      "fr": "orange",
+      "en": "orange"
+    }
+  },
+  "counts": {
+    "stories": 12,
+    "kev": 3
+  }
+}
