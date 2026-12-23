@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-23",
+  "date_long": "Wednesday, December 23, 2026",
+  "date_mast": "WEDNESDAY 23 DECEMBER 2026",
+  "built_at": "2026-12-23T17:48:31.676073+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+          "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-23T12:09:21+00:00",
+          "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified…",
+          "tags": []
+        },
+        {
+          "title": "Why Helpdesk Verification Has to Work Both Ways",
+          "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-23T11:43:04+00:00",
+          "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code…",
+          "tags": []
+        },
+        {
+          "title": "New Year, New Security Habits: Start the Year Cyber Safe",
+          "url": "https://blog.knowbe4.com/new-year-security-habits-cyber-safe",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-23T13:00:01+00:00",
+          "summary": "As the threat landscape has evolved significantly, scammers increasingly leverage artificial intelligence to craft sophisticated messages, replicate voices and generate convincing synthetic videos, rendering traditional indicators like spelling errors…",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Quoting Boris Cherny",
+          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-23T10:29:47+00:00",
+          "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I…",
+          "tags": []
+        },
+        {
+          "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+          "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-22T23:58:27+00:00",
+          "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7…",
+          "tags": []
+        },
+        {
+          "title": "Animating worlds",
+          "url": "https://openai.com/index/animating-worlds",
+          "source": "OpenAI",
+          "section": "ai",
+          "published": "2026-12-23T00:00:00+00:00",
+          "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "19-year-old arrested over hack of French press card holders' data",
+          "url": "https://www.lemonde.fr/en/pixels/article/2026/12/23/19-year-old-arrested-over-hack-of-french-press-card-holders-data_6811279_13.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-23T17:42:06+00:00",
+          "summary": "The man is suspected of being behind the data leak targeting the organization that issues press cards to professional journalists each year. Thousands of journalists' personal data were stolen.",
+          "tags": []
+        },
+        {
+          "title": "Darren Star, showrunner: 'Through Emily in Paris, I wanted to imagine a life here for a character, but also for myself'",
+          "url": "https://www.lemonde.fr/en/m-le-mag/article/2026/12/23/darren-star-showrunner-through-emily-in-paris-i-wanted-to-imagine-a-life-here-for-a-character-but-also-for-myself_6811246_117.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-23T17:01:08+00:00",
+          "summary": "'Who cares about France?' Struck by the beauty of Paris at the age of 19, the American screenwriter and producer made a six-season series in its honor some 40 years later. In an interview with Le Monde, he embraces his idealized version of the French capital…",
+          "tags": []
+        },
+        {
+          "title": "\"Carol of the bells\" returns to Kyiv",
+          "url": "https://www.france24.com/en/carol-of-the-bells-returns-to-kyiv",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-23T14:58:39+00:00",
+          "summary": "In Ukraine, one Christmas tune has taken on a special significance. Carol of the Bells was written by Ukrainian composer Mykola Leontovych, who based it on a traditional folk chant sung to wish families prosperity in the new year. The melody reached American…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Recap: Bruins fall behind early, can’t climb back in 5-2 loss",
+          "url": "https://www.stanleycupofchowder.com/26-27-game-coverage/60089/recap-bruins-fall-behind-early-cant-climb-back-in-5-2-loss",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-23T03:44:56+00:00",
+          "summary": "It was déja vu all over again for the Bruins on Tuesday night — the setting may have been different, but the story was ultimately the same. The B’s fell behind 2-0 just 2:32 into the first period and spent the rest of the night chasing the game, ultimately…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "December 23, 2003: Zina Garrison makes history as first Black captain of US Fed Cup team",
+          "url": "https://www.tennismajors.com/billie-jean-king-cup/december-23-2003-zina-garrison-makes-history-as-first-black-captain-of-us-fed-cup-team-313425.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-23T13:40:00+00:00",
+          "summary": "After a stellar playing career, Garrison took over as captain from Billie Jean King. But there would be a bitter ending to King's reign as Fed Cup captain",
+          "tags": []
+        },
+        {
+          "title": "Woman's Hour",
+          "url": "https://www.bbc.co.uk/sounds/play/m0035srg?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2026-12-23T11:32:00+00:00",
+          "summary": "The tennis legend and fearless campaigner for equality, Billie Jean King joins Nuala",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 108,
+  "sources_line": "BBC TENNIS, FRANCE 24 EUROPE, KNOWBE4, LE MONDE, OPENAI, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 11,
+      "low": -2,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 10,
+      "low": 6,
+      "conditions": "overcast"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and…",
+      "added": "2026-12-22",
+      "due": "2026-12-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "added": "2026-12-22",
+      "due": "2026-12-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    },
+    {
+      "cve": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup Improper Authorization Vulnerability",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
+      "added": "2026-12-18",
+      "due": "2027-01-01",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-26",
+      "away": "NYI",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Open BLS de Limoges",
+        "start": "2026-12-13",
+        "end": "2026-12-21",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-03",
+        "end": "2027-01-11",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-04",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -34
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "manuel",
+        "en": "textbook"
+      },
+      {
+        "fr": "haricot",
+        "en": "kidney bowl, bean, beans"
+      },
+      {
+        "fr": "sinon",
+        "en": "otherwise, except, except that"
+      }
+    ],
+    "quiz": {
+      "fr": "manuel",
+      "en": "textbook"
+    }
+  },
+  "counts": {
+    "stories": 12,
+    "kev": 3
+  }
+}
