@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-24",
+  "date_long": "Thursday, December 24, 2026",
+  "date_mast": "THURSDAY 24 DECEMBER 2026",
+  "built_at": "2026-12-24T17:37:44.051781+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "Phish Hard #3: The Sunglasses Problem",
+          "url": "https://blog.knowbe4.com/phish-hard-3-the-sunglasses-problem",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-24T13:00:00+00:00",
+          "summary": "In They Live , a drifter finds a box of sunglasses and puts a pair on. Suddenly the billboards say OBEY. The shop signs say CONSUME. The banknotes say THIS IS YOUR GOD.",
+          "tags": []
+        },
+        {
+          "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+          "source": "BleepingComputer",
+          "section": "email_security",
+          "published": "2026-12-24T10:50:25+00:00",
+          "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
+          "tags": []
+        },
+        {
+          "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+          "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+          "source": "Dark Reading",
+          "section": "email_security",
+          "published": "2026-12-24T14:30:00+00:00",
+          "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Datasette Edit (Datasette Advent Day 23)",
+          "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-23T23:55:15+00:00",
+          "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser…",
+          "tags": []
+        },
+        {
+          "title": "Merry Christmas!",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "source": "Hacker News",
+          "section": "ai",
+          "published": "2026-12-24T15:58:26+00:00",
+          "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100…",
+          "tags": []
+        },
+        {
+          "title": "datasette-export-database 0.3a3",
+          "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-22T23:57:20+00:00",
+          "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Hezbollah announces Christmas pause on Lebanon protests",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/24/hezbollah-announces-christmas-pause-on-lebanon-protests_6812104_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-24T17:04:37+00:00",
+          "summary": "The Iran-backed party-militia has been staging protests for weeks against the Lebanese government's efforts to disarm it.",
+          "tags": []
+        },
+        {
+          "title": "Dutch court bans sales of Meta smart glasses over privacy concerns",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/24/dutch-court-bans-sales-of-meta-smart-glasses-over-privacy-concerns_6812071_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-24T16:44:05+00:00",
+          "summary": "If Meta does not comply with the ban, the company faces a penalty of €100,000 a day.",
+          "tags": []
+        },
+        {
+          "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
+          "url": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-24T15:27:23+00:00",
+          "summary": "No sirens, no explosions… The 48-hour Christmas truce upon between Ukraine and Russia appears to be holding despite hundreds of violations reported by both sides.",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Public Skate: Bruins vs. Islanders, Part I",
+          "url": "https://www.stanleycupofchowder.com/gameday-open-threads/60081/public-skate-bruins-vs-islanders-part-i",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-22T22:00:00+00:00",
+          "summary": "Welcome to Tuesday Night Hockey, folks! With Christmas just a few days away, it’s a Tuesday that kind of feels like a Thursday or Friday, given the short week and general chaos of the holiday season. The Bruins had themselves a bad weekend, but they have a…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "Are female athletes being left behind in battle for brand power?",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2026-12-24T06:15:01+00:00",
+          "summary": "Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.",
+          "tags": []
+        },
+        {
+          "title": "The 2026 sports time capsule: 20 stories we want to remember",
+          "url": "https://www.theguardian.com/sport/2026/dec/24/the-2026-sports-time-capsule-20-stories-we-want-to-remember",
+          "source": "Guardian Tennis",
+          "section": "tennis",
+          "published": "2026-12-24T06:00:55+00:00",
+          "summary": "Fried chicken, stolen towels, bonfires and ice socks: We seal our time capsule with the best sporting tales of 2026. The summer’s defining slice of plastic. Sent off for a studs-up tackle in the USA’s last-32 World Cup win against Bosnia and Herzegovina…",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 109,
+  "sources_line": "BBC TENNIS, BLEEPINGCOMPUTER, DARK READING, FRANCE 24 EUROPE, GUARDIAN TENNIS, HACKER NEWS, KNOWBE4, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 16,
+      "low": 9,
+      "conditions": "heavy rain"
+    },
+    {
+      "code": "PAR",
+      "high": 10,
+      "low": 7,
+      "conditions": "overcast"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity…",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account…",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-26",
+      "away": "NYI",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Open BLS de Limoges",
+        "start": "2026-12-13",
+        "end": "2026-12-21",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-03",
+        "end": "2027-01-11",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-04",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -35
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "mariés",
+        "en": "married, bride and groom"
+      },
+      {
+        "fr": "écrit",
+        "en": "written, is writing, writes"
+      },
+      {
+        "fr": "blanches",
+        "en": "blank, white, sleepless"
+      }
+    ],
+    "quiz": {
+      "fr": "mariés",
+      "en": "married, bride and groom"
+    }
+  },
+  "counts": {
+    "stories": 12,
+    "kev": 3
+  }
+}
