@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-25",
+  "date_long": "Friday, December 25, 2026",
+  "date_mast": "FRIDAY 25 DECEMBER 2026",
+  "built_at": "2026-12-25T17:35:39.582217+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-25T09:15:38+00:00",
+          "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav…",
+          "tags": []
+        },
+        {
+          "title": "W3C resets all account passwords after hackers breach its systems",
+          "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+          "source": "BleepingComputer",
+          "section": "email_security",
+          "published": "2026-12-23T18:33:14+00:00",
+          "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.",
+          "tags": []
+        },
+        {
+          "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+          "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+          "source": "Dark Reading",
+          "section": "email_security",
+          "published": "2026-12-23T22:51:14+00:00",
+          "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Pelican brass band Christmas carols",
+          "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-25T15:45:33+00:00",
+          "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags…",
+          "tags": []
+        },
+        {
+          "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-25T11:31:54+00:00",
+          "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin…",
+          "tags": []
+        },
+        {
+          "title": "Found a backdoor on my NixOS laptop",
+          "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+          "source": "Hacker News",
+          "section": "ai",
+          "published": "2026-12-25T14:59:10+00:00",
+          "summary": "",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Kinshasa floods leave at least 115 dead in DR Congo",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/25/kinshasa-floods-leave-at-least-115-dead-in-dr-congo_6812866_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-25T16:42:41+00:00",
+          "summary": "The four-day downpour caused landslides and widespread havoc in the huge city of 17 million people that is stricken with poor drainage and infrastructure. The search for victims continued on Friday.",
+          "tags": []
+        },
+        {
+          "title": "Six months after Venezuela earthquakes, volunteers continue to search for bodies in La Guaira: 'I will make room for sorrow once my mission is over'",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/25/six-months-after-venezuela-earthquakes-volunteers-continue-to-search-for-bodies-in-la-guaira-i-will-make-room-for-sorrow-once-my-mission-is-over_6812864_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-25T16:00:04+00:00",
+          "summary": "Thousands of people are still missing in the area north of Caracas, which was struck by two earthquakes on June 24. The official death toll, which has not been updated since late August, stands at over 6,500, and groups of people continue to search through…",
+          "tags": []
+        },
+        {
+          "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+          "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-25T17:18:34+00:00",
+          "summary": "Britain's King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity's \"light\" and the virtues of \"selfless humanity, the desire ... to help others in need\" in his annual Christmas Day…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": []
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "December 25, 1942: The day Francoise Durr was born",
+          "url": "https://www.tennismajors.com/wta-tour-news/december-25-1942-the-day-francoise-durr-was-born-313600.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-25T07:00:00+00:00",
+          "summary": "On December 25, 1942, Francoise Durr, one of the greatest French tennis players in history, was born. Discover a little more about her and particularly the unorthodox technique she had",
+          "tags": []
+        },
+        {
+          "title": "Draper will not make injury comeback in Australia",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2026-12-24T18:41:07+00:00",
+          "summary": "Jack Draper decides against making a January comeback from injury at Australian Open.",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 110,
+  "sources_line": "BBC TENNIS, BLEEPINGCOMPUTER, DARK READING, FRANCE 24 EUROPE, HACKER NEWS, LE MONDE, SIMON WILLISON, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 16,
+      "low": 0,
+      "conditions": "rain"
+    },
+    {
+      "code": "PAR",
+      "high": 12,
+      "low": 10,
+      "conditions": "light rain"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity…",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account…",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-26",
+      "away": "NYI",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Open BLS de Limoges",
+        "start": "2026-12-13",
+        "end": "2026-12-21",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-03",
+        "end": "2027-01-11",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-04",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -36
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "intelligente",
+        "en": "intelligent, clever, smart"
+      },
+      {
+        "fr": "noël",
+        "en": "Christmas"
+      },
+      {
+        "fr": "nos",
+        "en": "our"
+      }
+    ],
+    "quiz": {
+      "fr": "intelligente",
+      "en": "intelligent, clever, smart"
+    }
+  },
+  "counts": {
+    "stories": 11,
+    "kev": 3
+  }
+}
