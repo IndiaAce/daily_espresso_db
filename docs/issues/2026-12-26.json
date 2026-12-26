@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-26",
+  "date_long": "Saturday, December 26, 2026",
+  "date_mast": "SATURDAY 26 DECEMBER 2026",
+  "built_at": "2026-12-26T16:48:42.834454+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+          "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-23T10:00:46+00:00",
+          "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate…",
+          "tags": []
+        },
+        {
+          "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+          "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-23T08:06:55+00:00",
+          "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen…",
+          "tags": []
+        },
+        {
+          "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+          "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+          "source": "Dark Reading",
+          "section": "email_security",
+          "published": "2026-12-23T17:05:31+00:00",
+          "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-26T05:10:47+00:00",
+          "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the…",
+          "tags": []
+        },
+        {
+          "title": "Everyone is building something and no one is using anything",
+          "url": "https://news.ycombinator.com/item?id=51061881",
+          "source": "Hacker News",
+          "section": "ai",
+          "published": "2026-12-26T15:10:46+00:00",
+          "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche…",
+          "tags": []
+        },
+        {
+          "title": "datasette-sparklines 0.1",
+          "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-25T08:57:27+00:00",
+          "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Marion Cotillard in 'Roma Elastica': 'Acting in a Bertrand Mandico film means stepping into a work of art'",
+          "url": "https://www.lemonde.fr/en/culture/article/2026/12/26/marion-cotillard-in-roma-elastica-acting-in-a-bertrand-mandico-film-means-stepping-into-a-work-of-art_6813490_30.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-26T16:00:04+00:00",
+          "summary": "The French actor, who plays a fading star in the director's latest feature, speaks to Le Monde about Mandico's distinctive cinematic world and how aging is portrayed on screen.",
+          "tags": []
+        },
+        {
+          "title": "Thousands protest in Bangladesh as ousted PM Hasina to return from exile",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-to-return-from-exile_6813424_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-26T13:56:19+00:00",
+          "summary": "Sheikh Hasina, who faces a death sentence for crimes against humanity, will attempt to enter Bangladesh on Monday, her Awami League party has said, urging supporters to gather in huge numbers.",
+          "tags": []
+        },
+        {
+          "title": "Russia restarts strikes across Ukraine",
+          "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-26T14:18:37+00:00",
+          "summary": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. The 48-hour truce had…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "2026-2027 World Juniors PRIMER: Everything you need to know!",
+          "url": "https://www.stanleycupofchowder.com/bruins-international/60086/2026-2027-world-juniors-primer-everything-you-need-to-know",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-26T11:00:00+00:00",
+          "summary": "Just the Facts Bruins Prospects at the World Juniors Defenseman Liam Pettersson is the sole Bruins prospect playing at the World Juniors this year, for Sweden. Group Previews Group A – The Salty Spitoon Group B – Base camp for Canada What’s the Schedule like?…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "December 26, 1947: The day reigning Wimbledon and US Nationals champ Jack Kramer played his first professional match",
+          "url": "https://www.tennismajors.com/atp/26-december-1947-on-this-day-jack-kramer-played-his-first-proffesional-match-313607.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-26T17:32:00+00:00",
+          "summary": "Every day, Tennis Majors goes back in time to look back on a significant event for the tennis world. On December 26, 1947, Jack Kramer, facing Bobby Riggs, played his first professional match in front of a packed house despite the worst snowstorm that hit New…",
+          "tags": []
+        },
+        {
+          "title": "The best Australian sporting moments – in pictures",
+          "url": "https://www.theguardian.com/sport/gallery/2026/dec/27/australian-sport-highlights-best-moments-2026-pictures",
+          "source": "Guardian Tennis",
+          "section": "tennis",
+          "published": "2026-12-26T14:00:23+00:00",
+          "summary": "High-flying Winter Olympians, spectacular Socceroos and the NFL’s Australia debut are among the highlights from the 2026 year in sport Continue reading...",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 111,
+  "sources_line": "DARK READING, FRANCE 24 EUROPE, GUARDIAN TENNIS, HACKER NEWS, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 6,
+      "low": 0,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 11,
+      "low": 9,
+      "conditions": "light rain"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity…",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account…",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-26",
+      "away": "NYI",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Open BLS de Limoges",
+        "start": "2026-12-13",
+        "end": "2026-12-21",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-03",
+        "end": "2027-01-11",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-04",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -37
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "prix",
+        "en": "fare, price, prizes"
+      },
+      {
+        "fr": "doit",
+        "en": "needs to, has to, must"
+      },
+      {
+        "fr": "allumez",
+        "en": "light, turn on"
+      }
+    ],
+    "quiz": {
+      "fr": "prix",
+      "en": "fare, price, prizes"
+    }
+  },
+  "counts": {
+    "stories": 12,
+    "kev": 3
+  }
+}
