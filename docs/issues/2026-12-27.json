@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-27",
+  "date_long": "Sunday, December 27, 2026",
+  "date_mast": "SUNDAY 27 DECEMBER 2026",
+  "built_at": "2026-12-27T17:19:01.231725+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+          "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-22T17:31:20+00:00",
+          "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The…",
+          "tags": []
+        },
+        {
+          "title": "Identity Security 2027: Four Predictions and Recommendations",
+          "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+          "source": "Dark Reading",
+          "section": "email_security",
+          "published": "2026-12-22T21:30:16+00:00",
+          "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Publishing Git repos with a static site generator",
+          "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-27T12:25:25+00:00",
+          "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a…",
+          "tags": []
+        },
+        {
+          "title": "Endings and Beginnings",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-27T11:54:04+00:00",
+          "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the…",
+          "tags": []
+        },
+        {
+          "title": "A Sonnet for Another Machine",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "source": "OpenAI",
+          "section": "ai",
+          "published": "2026-12-23T00:00:00+00:00",
+          "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "At Paris's Le Phénix bookshop, Beijing trips over its own censorship",
+          "url": "https://www.lemonde.fr/en/books/article/2026/12/27/at-paris-s-le-phenix-bookshop-beijing-trips-over-its-own-censorship_6814183_33.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-27T15:00:09+00:00",
+          "summary": "Bought at the end of 2014 by China's state publishing giant, France's oldest Chinese bookstore had until now maintained its independence. But in mid-November, it underwent a confusing purge as Beijing tightens its political grip.",
+          "tags": []
+        },
+        {
+          "title": "France designates General de Gaulle's home a historic monument",
+          "url": "https://www.lemonde.fr/en/france/article/2026/12/27/france-designates-general-de-gaulle-s-home-a-historic-monument_6814150_7.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-27T14:43:13+00:00",
+          "summary": "La Boisserie estate, which is open to visitors, will continue to remain in the family's ownership, according to Jean-Jacques Neuer, lawyer for the general's grandson.",
+          "tags": []
+        },
+        {
+          "title": "Voting underway in Serbia",
+          "url": "https://www.france24.com/en/voting-underway-in-serbia",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-27T13:16:36+00:00",
+          "summary": "Serbians are heading to the polls this Sunday to elect a new president, two months after a student-backed movement swept to victory in parliamentary elections. Its candidate, chemistry professor Radomir Saičić, is the frontrunner in a three-way race, which…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Morning Precap: Tri-state",
+          "url": "https://www.stanleycupofchowder.com/morning-skate-open-threads/60123/morning-precap-tri-state",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-27T12:00:00+00:00",
+          "summary": "A “Precap”? What is this, another one of those typos, like the time I left “TEMPLATE TO CLONE FOR FUTURE” as a published post title??? No, this one was intentional — the Bruins played on Saturday night, and will turn right back around and play Sunday night…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "December 27, 2007: The day Evonne Goolagong was granted world No 1 status after a 31-year wait",
+          "url": "https://www.tennismajors.com/wta-tour-news/december-27-2007-evonne-goolagong-finally-granted-world-no-1-status-313698.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-27T10:10:00+00:00",
+          "summary": "Every day, Tennis Majors goes back in time to look back on a significant event for the tennis world. On December 27, 2007, the WTA Tour corrected an oversight in the 1976 rankings which made Evonne Goolagong the second woman in WTA history to become world No 1",
+          "tags": []
+        },
+        {
+          "title": "From sandpapergate to the Sydney Swans saga: 2026 was the year of the sporting scandal | Jonathan Horn",
+          "url": "https://www.theguardian.com/sport/2026/dec/28/from-sandpapergate-to-sydney-swans-saga-year-of-australia-sporting-scandal-ntwnfb",
+          "source": "Guardian Tennis",
+          "section": "tennis",
+          "published": "2026-12-27T14:00:52+00:00",
+          "summary": "Whether it was Usman Khawaja’s explosive book or a missed opportunity for gambling reform, Australian sport had nearly as many lows as highs This story was a runaway train and very much of its era. It prompted comment from the prime minister, the governor…",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 112,
+  "sources_line": "DARK READING, FRANCE 24 EUROPE, GUARDIAN TENNIS, LE MONDE, OPENAI, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 8,
+      "low": 0,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 11,
+      "low": 8,
+      "conditions": "light rain"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity…",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account…",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-27",
+      "away": "BOS",
+      "home": "NJD"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Open BLS de Limoges",
+        "start": "2026-12-13",
+        "end": "2026-12-21",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "Brisbane International",
+        "tour": "WTA",
+        "start": "2027-01-03",
+        "end": "2027-01-11",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-04",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -38
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "le mieux",
+        "en": "best, the best"
+      },
+      {
+        "fr": "ouvrez",
+        "en": "are opening, open, opening"
+      },
+      {
+        "fr": "n'ai pas",
+        "en": "do not have, have not, haven't"
+      }
+    ],
+    "quiz": {
+      "fr": "le mieux",
+      "en": "best, the best"
+    }
+  },
+  "counts": {
+    "stories": 11,
+    "kev": 3
+  }
+}
