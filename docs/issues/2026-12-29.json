@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-29",
+  "date_long": "Tuesday, December 29, 2026",
+  "date_mast": "TUESDAY 29 DECEMBER 2026",
+  "built_at": "2026-12-29T18:41:22.365169+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-29T16:11:48+00:00",
+          "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026…",
+          "tags": []
+        },
+        {
+          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2026-12-29T03:48:40+00:00",
+          "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate…",
+          "tags": []
+        },
+        {
+          "title": "Citrix discloses breach, urges customers to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+          "source": "BleepingComputer",
+          "section": "email_security",
+          "published": "2026-12-29T08:14:58+00:00",
+          "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "60 of our biggest announcements in 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "source": "Google AI",
+          "section": "ai",
+          "published": "2026-12-29T15:00:00+00:00",
+          "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+          "tags": []
+        },
+        {
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "url": "https://github.com/simeronAI/marlin",
+          "source": "Hacker News",
+          "section": "ai",
+          "published": "2026-12-29T15:45:09+00:00",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+          "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-24T22:58:15+00:00",
+          "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works…",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "Cuba, an island nation on the brink of collapse",
+          "url": "https://www.lemonde.fr/en/international/visuel/2026/12/29/cuba-an-island-nation-on-the-brink-of-collapse_6815866_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-29T18:00:02+00:00",
+          "summary": "Weakened by decades of embargo, a deep economic crisis and dwindling oil supplies, Cuba is going through a period of uncertainty not seen since the collapse of the Soviet Union. On December 28, the United States bombed a military facility in the port of…",
+          "tags": []
+        },
+        {
+          "title": "Space powers' ambitions threaten the Moon as humanity's common ground",
+          "url": "https://www.lemonde.fr/en/opinion/article/2026/12/29/space-powers-ambitions-threaten-the-moon-as-humanity-s-common-ground_6815767_23.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2026-12-29T17:00:09+00:00",
+          "summary": "As the United States and China race to exploit the Moon's resources, they threaten the principle of non-appropriation that has guaranteed every country's freedom to explore space since 1967.",
+          "tags": []
+        },
+        {
+          "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+          "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2026-12-29T15:54:55+00:00",
+          "summary": "Polish Prime Minister Donald Tusk warned Tuesday that Moscow was attempting to divide NATO allies by pursuing different diplomatic strategies after violating EU airspace. While Russian President Vladimir Putin has accepted \"responsibility\" for an airspace…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "WJC Day 3 RECAP: The many kinds of Doubt",
+          "url": "https://www.stanleycupofchowder.com/bruins-international/60158/wjc-day-3-recap-the-many-kinds-of-doubt",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2026-12-29T11:01:00+00:00",
+          "summary": "Game 1: Canada grinds Latvia into paste in 8-1 victory Canada was so No Doubt to win tonight they started playing It’s My Life on Latvia’s backcheck. Game Notes Game 2: USA and Slovakia play yet another close game, but the Americans win 3-2 It’s always the…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "“No room for mistake”: why it is no accident that Djokovic keeps beating world No. 1s",
+          "url": "https://www.tennismajors.com/atp/no-room-for-mistake-djokovic-explains-the-obsession-with-detail-that-still-has-him-beating-world-no-1s-868572.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2026-12-29T13:20:56+00:00",
+          "summary": "After beating Alexander Zverev in the Six Kings Slam semi-finals in Riyadh, Novak Djokovic, 39, traced his attention to detail back to his childhood and to the knockout format, all the way down to the new specifications on his racket.",
+          "tags": []
+        },
+        {
+          "title": "Tom Jenkins’s best sport photographs of 2026",
+          "url": "https://www.theguardian.com/artanddesign/2026/dec/29/tom-jenkinss-best-sport-photographs-of-2026",
+          "source": "Guardian Tennis",
+          "section": "tennis",
+          "published": "2026-12-29T08:00:43+00:00",
+          "summary": "The Guardian sport photographer selects his favourite images he has taken this year and recalls the stories behind them It’s that time of year again! Here is a selection of my favourite pictures among the thousands I shot in 2026 – a few of them having never…",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 114,
+  "sources_line": "BLEEPINGCOMPUTER, FRANCE 24 EUROPE, GOOGLE AI, GUARDIAN TENNIS, HACKER NEWS, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 10,
+      "low": 0,
+      "conditions": "drizzle"
+    },
+    {
+      "code": "PAR",
+      "high": 11,
+      "low": 9,
+      "conditions": "light rain"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-161211",
+      "vendor": "Validator",
+      "product": "Nu.Validator",
+      "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can…",
+      "added": "2026-12-29",
+      "due": "2027-01-01",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+    },
+    {
+      "cve": "CVE-2026-52728",
+      "vendor": "pluginsGLPI",
+      "product": "GenericObject",
+      "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code…",
+      "added": "2026-12-29",
+      "due": "2027-01-01",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+    },
+    {
+      "cve": "CVE-2020-15175",
+      "vendor": "GLPI Project / Teclib",
+      "product": "GLPI",
+      "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess…",
+      "added": "2026-12-29",
+      "due": "2027-01-01",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2026-12-30",
+      "away": "EDM",
+      "home": "BOS"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Next Gen ATP Finals",
+        "start": "2026-12-09",
+        "end": "2026-12-14",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "Open BLS de Limoges",
+        "start": "2026-12-13",
+        "end": "2026-12-21",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [],
+    "rankings": {
+      "WTA": [
+        {
+          "rank": 1,
+          "name": "Elena Rybakina",
+          "points": 8099.0
+        },
+        {
+          "rank": 2,
+          "name": "Mirra Andreeva",
+          "points": 7806.0
+        },
+        {
+          "rank": 3,
+          "name": "Aryna Sabalenka",
+          "points": 6685.0
+        }
+      ],
+      "ATP": [
+        {
+          "rank": 1,
+          "name": "Alexander Zverev",
+          "points": 10350.0
+        },
+        {
+          "rank": 2,
+          "name": "Jannik Sinner",
+          "points": 7950.0
+        },
+        {
+          "rank": 3,
+          "name": "Carlos Alcaraz",
+          "points": 7600.0
+        }
+      ]
+    },
+    "upcoming": [
+      {
+        "name": "ASB Classic",
+        "tour": "WTA",
+        "start": "2027-01-04",
+        "end": "2027-01-17",
+        "major": false
+      },
+      {
+        "name": "Hobart International",
+        "tour": "WTA",
+        "start": "2027-01-11",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -40
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "nu",
+        "en": "naked, nude"
+      },
+      {
+        "fr": "ouvrent",
+        "en": "are opening, open"
+      },
+      {
+        "fr": "pardon",
+        "en": "excuse me"
+      }
+    ],
+    "quiz": {
+      "fr": "nu",
+      "en": "naked, nude"
+    }
+  },
+  "counts": {
+    "stories": 12,
+    "kev": 3
+  }
+}
