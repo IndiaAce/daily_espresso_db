@@ -1,0 +1,323 @@
+{
+  "date": "2027-01-01",
+  "date_long": "Friday, January 1, 2027",
+  "date_mast": "FRIDAY 1 JANUARY 2027",
+  "built_at": "2027-01-01T18:47:38.671580+00:00",
+  "masthead": {
+    "tagline": "Five things, no scrolling",
+    "edition": "Vol. I"
+  },
+  "sections": {
+    "email_security": {
+      "key": "email_security",
+      "label": "Email Security",
+      "stories": [
+        {
+          "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+          "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2027-01-01T11:30:00+00:00",
+          "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual…",
+          "tags": []
+        },
+        {
+          "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+          "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+          "source": "The Hacker News",
+          "section": "email_security",
+          "published": "2027-01-01T11:20:28+00:00",
+          "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own…",
+          "tags": []
+        },
+        {
+          "title": "Demon Cookies: A New Phishing Kit That Steals Microsoft 365 Sessions",
+          "url": "https://blog.knowbe4.com/demon-cookies-phishing-kit-steals-m365-sessions",
+          "source": "KnowBe4",
+          "section": "email_security",
+          "published": "2026-12-29T22:11:19+00:00",
+          "summary": "Lead Analysts: Prabhakaran Ravichandhiran, Jeewan Singh Jalal The operators named the kit themselves. A version number, a designed login screen and optional two-step sign-in suggest a product, not a one-off phishing script.",
+          "tags": []
+        }
+      ]
+    },
+    "ai": {
+      "key": "ai",
+      "label": "AI / ML Research",
+      "stories": [
+        {
+          "title": "Quoting Ben Collins",
+          "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2027-01-01T01:39:12+00:00",
+          "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better…",
+          "tags": []
+        },
+        {
+          "title": "unkernel",
+          "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+          "source": "Simon Willison",
+          "section": "ai",
+          "published": "2026-12-31T23:47:39+00:00",
+          "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for…",
+          "tags": []
+        },
+        {
+          "title": "TRELLIS.3",
+          "url": "https://microsoft.github.io/TRELLIS.3/",
+          "source": "Hacker News",
+          "section": "ai",
+          "published": "2027-01-01T17:06:58+00:00",
+          "summary": "",
+          "tags": []
+        }
+      ]
+    },
+    "france": {
+      "key": "france",
+      "label": "France & Europe",
+      "stories": [
+        {
+          "title": "2027, a pivotal election year that could radically alter Europe's face",
+          "url": "https://www.lemonde.fr/en/international/article/2027/01/01/2027-a-pivotal-election-year-that-could-radically-alter-europe-s-face_6816893_4.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2027-01-01T16:00:12+00:00",
+          "summary": "After the November 2026 elections in Spain, seven other EU countries are set to call their citizens to the polls in 2027. Against a backdrop of rising populism, renewed social tensions, and shrinking budgetary margins, these elections will be decisive for…",
+          "tags": []
+        },
+        {
+          "title": "EU bans Russian LNG, posing challenges for both Europe and Russia",
+          "url": "https://www.lemonde.fr/en/economy/article/2027/01/01/eu-bans-russian-lng-posing-major-challenges-for-both-europe-and-russia_6814513_20.html",
+          "source": "Le Monde",
+          "section": "france",
+          "published": "2027-01-01T14:10:50+00:00",
+          "summary": "Starting January 1, the EU is halting all liquefied natural gas imports from Russia. The embargo will trigger a complex redistribution of Russian supply toward Asia and could stoke tensions in the market, which was already rocked by the war in the Middle East.",
+          "tags": []
+        },
+        {
+          "title": "Russia, Ukraine accuse each other of ceasefire violations",
+          "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+          "source": "France 24 Europe",
+          "section": "france",
+          "published": "2027-01-01T16:50:24+00:00",
+          "summary": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow claims…",
+          "tags": []
+        }
+      ]
+    },
+    "nhl": {
+      "key": "nhl",
+      "label": "NHL",
+      "stories": [
+        {
+          "title": "Public Skate: Bruins vs. Blackhawks",
+          "url": "https://www.stanleycupofchowder.com/gameday-open-threads/60221/public-skate-bruins-vs-blackhawks",
+          "source": "Stanley Cup of Chowder",
+          "section": "nhl",
+          "published": "2027-01-01T18:00:00+00:00",
+          "summary": "Happy New Year! The Boston Bruins are back in action to take on the Chicago Blackhawks on the road! Michael DiPetro will get the nod in net for his fourth consecutive game. The previous three starts of him was his longest consecutive stretch in his NHL…",
+          "tags": []
+        }
+      ]
+    },
+    "tennis": {
+      "key": "tennis",
+      "label": "Tennis",
+      "stories": [
+        {
+          "title": "“I’ll go out there to win”: Giorgi sets her comeback for Monastir in January",
+          "url": "https://www.tennismajors.com/wta-tour-news/ill-go-out-there-to-win-giorgi-sets-her-comeback-for-monastir-in-january-867677.html",
+          "source": "Tennis Majors",
+          "section": "tennis",
+          "published": "2027-01-01T18:47:08+00:00",
+          "summary": "Nearly three years after her last match, against Iga Swiatek at the 2024 Miami Open, the 35-year-old Italian has named her first tournament back: a W50 event in Tunisia, in the week of January 11. She returns as a mother, with her husband as coach and without…",
+          "tags": []
+        },
+        {
+          "title": "Is this really a 'weak ATP era'?",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/c6rmym3djmvpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Tennis",
+          "section": "tennis",
+          "published": "2027-01-01T09:41:17+00:00",
+          "summary": "Going into the 2027 season, the quality of the ATP top 10 and Alexander Zverev's status as world number one remains under question - so is this a weak era?",
+          "tags": []
+        }
+      ]
+    }
+  },
+  "edition_no": 117,
+  "sources_line": "BBC TENNIS, FRANCE 24 EUROPE, HACKER NEWS, KNOWBE4, LE MONDE, SIMON WILLISON, STANLEY CUP OF CHOWDER, TENNIS MAJORS, THE HACKER NEWS",
+  "weather": [
+    {
+      "code": "BOS",
+      "high": 4,
+      "low": -4,
+      "conditions": "overcast"
+    },
+    {
+      "code": "PAR",
+      "high": 11,
+      "low": 4,
+      "conditions": "showers"
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-160777",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import…",
+      "added": "2026-12-31",
+      "due": "2027-01-03",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+    },
+    {
+      "cve": "CVE-2026-107105",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to…",
+      "added": "2026-12-30",
+      "due": "2027-01-02",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
+    },
+    {
+      "cve": "CVE-2026-149566",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on…",
+      "added": "2026-12-30",
+      "due": "2027-01-02",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+    }
+  ],
+  "nhl": {
+    "last_meeting": {
+      "date": "2026-11-12",
+      "venue": "TD Garden",
+      "away": "MTL",
+      "away_score": 5,
+      "home": "BOS",
+      "home_score": 2,
+      "overtime": false,
+      "period": "REG"
+    },
+    "next_game": {
+      "date": "2027-01-01",
+      "away": "BOS",
+      "home": "CHI"
+    },
+    "offseason": false,
+    "label": "NHL — B's & Habs"
+  },
+  "tennis": {
+    "events": [
+      {
+        "name": "Brisbane International presented by ANZ",
+        "start": "2026-12-31",
+        "end": "2027-01-11",
+        "venue": "",
+        "major": false
+      },
+      {
+        "name": "ASB Classic",
+        "start": "2027-01-01",
+        "end": "2027-01-17",
+        "venue": "",
+        "major": false
+      }
+    ],
+    "following": [
+      {
+        "name": "Iga Świątek",
+        "last": null,
+        "next": {
+          "event": "Brisbane International presented by ANZ",
+          "grouping": "Women's Singles",
+          "round": "Round 2",
+          "date": "2027-01-05",
+          "state": "pre",
+          "status": "Scheduled",
+          "players": [
+            {
+              "name": "TBD",
+              "winner": false,
+              "sets": []
+            },
+            {
+              "name": "Iga Swiatek",
+              "winner": false,
+              "sets": []
+            }
+          ],
+          "opponent": "TBD",
+          "won": false
+        }
+      }
+    ],
+    "rankings": {},
+    "upcoming": [
+      {
+        "name": "Hobart International",
+        "tour": "WTA",
+        "start": "2027-01-11",
+        "end": "2027-01-17",
+        "major": false
+      },
+      {
+        "name": "Adelaide International",
+        "tour": "WTA",
+        "start": "2027-01-11",
+        "end": "2027-01-17",
+        "major": false
+      }
+    ],
+    "label": "Tennis — WTA & ATP"
+  },
+  "rotating": {
+    "label": "Currently Obsessed / GTA VI",
+    "caption": "DAYS TO 19 NOVEMBER",
+    "entries": [
+      {
+        "title": "The leak didn't move the date",
+        "body": "Rockstar ran its Netflix Extended Look on 27 August as planned, and 19 November still stands. Take-Two, meanwhile, has served DMCA subpoenas on Microsoft, Discord, X and Google chasing the handle CyberLeek."
+      },
+      {
+        "title": "Someone is counter-programming launch day",
+        "body": "Devolver Digital has a mystery game dated 19 November. Pre-orders have been open since June: Standard $79.99, Ultimate $99.99, no special edition."
+      }
+    ],
+    "days": -43
+  },
+  "drill": {
+    "cards": [
+      {
+        "fr": "commentaire",
+        "en": "review"
+      },
+      {
+        "fr": "salle de sport",
+        "en": "gym"
+      },
+      {
+        "fr": "penser à",
+        "en": "think of"
+      }
+    ],
+    "quiz": {
+      "fr": "commentaire",
+      "en": "review"
+    }
+  },
+  "counts": {
+    "stories": 12,
+    "kev": 3
+  }
+}
